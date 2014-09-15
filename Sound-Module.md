@@ -1,6 +1,6 @@
 # Sound Module
 
-The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://www.createjs.com/#!/SoundJS) which provides the ability to play low-latency audio using the Web Audio API (with a convenient Flash-fallback). This modules reduces the setup needed, takes care of feature detecting and provides important missing features from SoundJS (for instance, the concept of sound "contexts", or groups, to make it much easier to pause or mute all music, sound effects or voice over audio). 
+The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://www.createjs.com/#!/SoundJS) which provides the ability to play low-latency audio using the [Web Audio API](https://webaudio.github.io/web-audio-api/) (with a convenient Flash-fallback). This modules reduces the setup needed, takes care of feature detecting and provides important missing features from SoundJS (for instance, the concept of sound "contexts", or groups, to make it much easier to pause or mute all music, sound effects or voice over audio). 
 
 ## Installing
 
