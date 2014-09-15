@@ -25,12 +25,15 @@ cloudkid.Sound.init({
 	// comes with SoundJS, this provides the
 	// Web Audio API fallback support on
 	// browsers such as Internet Explorer
-	swfPath: 'js/vendor/soundjs/lib/'
-}, onSoundReady);
-
-function onSoundReady() {
+	swfPath: 'js/vendor/soundjs/lib/', // default is 'assets/swfs/'
+	ready: function() {
+		// Sound is ready to use!
+	}
+});
+// Ord alternately, with no options
+cloudkid.Sound.init(function(){
 	// Sound is ready to use!
-}
+});
 ```
 
 ### Loading Sounds
