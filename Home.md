@@ -4,9 +4,9 @@ Welcome to the Wiki for the CloudKidFramework. Here's you'll find usage examples
 
 The framework consists of a core and a collection of optional modules. These modules provide specific functionality which you can use in your canvas application, such as adding sound or setting up localization. Any distribution files (contained in the _dist_ folder) which does not include _.min_ are the concatenated, debug versions, a.k.a. _unminified versions_. These unminified versions include full documentation as well as any debug code. **It's unwise to use the unminified versions in a production environment.**
 
-### Required Core
+### Required Modules
 
-* **[Framework](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Framework)** _dist/core.min.js_ (Must be included before all other optional modules)
+* **[Core](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Framework)** _dist/core.min.js_ (Must be included before all other optional modules)
 
 ### Optional Modules
 
