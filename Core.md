@@ -18,4 +18,5 @@ The main framework module (or "core") is required for including before any other
 
 ## Classes
 
-* [cloudkid.Application](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application)
+* **[Application](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application)** Main application or game class
+* **[Loader](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Loader)** External loading of assets
