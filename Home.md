@@ -6,7 +6,7 @@ The framework consists of a core and a collection of optional modules. These mod
 
 ### Required Modules
 
-* **[Core](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Framework)** _dist/core.min.js_ (Must be included before all other optional modules)
+* **[Core](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core)** _dist/core.min.js_ (Must be included before all other optional modules)
 
 ### Optional Modules
 
