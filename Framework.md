@@ -12,6 +12,10 @@ The main framework module (or "core") is required for including before any other
 * Event dispatching functionality
 * `namespace` and `include` functions
 
+## Dependencies
+
+* **[PreloadJS](https://github.com/CreateJS/PreloadJS)** Required for external loading of assets. Works with a variety of file-types like JSON, images, JavaScript, Sounds. 
+
 ## Usage
 
 It's assumed that there can only ever be a single `cloudkid.Application` instance created. It's possible to get the singleton instance via `cloudkid.Application.instance`. Here's a basic HTML page setup.
