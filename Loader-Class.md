@@ -1,0 +1,1 @@
+Loader is a simplified interface for interacting with CreateJS's [PreloadJS](https://github.com/CreateJS/PreloadJS). 
