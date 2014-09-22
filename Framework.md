@@ -18,4 +18,4 @@ The main framework module (or "core") is required for including before any other
 
 ## Classes
 
-* Application
+* [cloudkid.Application](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application)
