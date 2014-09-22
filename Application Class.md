@@ -199,9 +199,9 @@ Optional, additional options that get passed to the constructor of the display b
 Add a new display to the list of application display. A display is a specific renderer (CreateJS, PIXI, native) attached to a canvas DOMElement on the stage.
 
 > #### Parameters
-> * id _string_ The id attribute of the canvas DOMElement
-> * displayConstructor _function_ The function to create the new display from. Options include: `cloudkid.CreateJSDisplay`, `cloudkid.PixiDisplay`, or `cloudkid.GenericDisplay`
-> * options _object_ (optional) Display-specific options
+> * **id** _string_ The id attribute of the canvas DOMElement
+> * **displayConstructor** _function_ The function to create the new display from. Options include: `cloudkid.CreateJSDisplay`, `cloudkid.PixiDisplay`, or `cloudkid.GenericDisplay`
+> * **options** _object_ (optional) Display-specific options
 > #### Return
 > _object_ The new display object created.
 
@@ -219,7 +219,7 @@ var display = Application.instance.addDisplay(
 Get an Application's display by id.
 
 > ####Parameters
-> * id _string_ The id attribute of the canvas DOMElement
+> * **id** _string_ The id attribute of the canvas DOMElement
 > ####Return
 > The display object if found, null if not.
 
@@ -238,8 +238,64 @@ Get a collection of all the current displays.
 Remove an Application's display by an id.
 
 > ####Parameters
-> * id _string_ The id attribute of the canvas DOMElement
+> * **id** _string_ The id attribute of the canvas DOMElement
 
 ```js
 Application.instance.removeDisplay("stage");
 ```
+
+## Events
+
+Event handling is very similar to JQuery or other popular JavaScript libraries. Here are some examples of adding events to the Application:
+
+```js
+Application.instance.on('init', function(){
+	// Ready!
+});
+Application.instance.on({
+	init: function(){
+		// Ready!
+	},
+	destroy: function(){
+		// Cleanup!
+	}
+});
+```
+
+### init
+When the application is initialized and ready to use. 
+
+### destroy
+When the application is destroyed by calling `Application.instance.destroy()`. Other modules and components and listen to the destroy event and do any required clean-up of timers, event listeners, etc. 
+
+### pause
+The pause event happen whenever a change in either pausing or resuming the Application. 
+
+**Arguments**
+* **paused** _boolean_ What the paused state of the application is.
+
+### paused
+The paused event happens when the Application becomes paused.
+
+### resumed
+The resume event happens when the Application resumes from a paused state.
+
+### resize
+The resize event happens whenever the Application displays are resized.
+
+**Arguments**
+* **width** _number_ The new width of the Application
+* **height** _height_ The new height of the Application
+
+```js
+var center;
+Application.instance.on('resize', function(width, height){
+	// Get the new center point of the application	
+	center = {
+		x : width / 2,
+		y : height / 2
+	};
+});
+```
+
+
