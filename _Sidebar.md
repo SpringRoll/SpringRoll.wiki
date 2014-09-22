@@ -1,8 +1,8 @@
 # Required Modules
 
-* **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)
+* **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)**
 
 # Optional Modules
 
-* **[Sound Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Module)
+* **[Sound Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Module)**
  
