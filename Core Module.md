@@ -16,6 +16,15 @@ The main framework module (or "core") is required for including before any other
 
 * **[PreloadJS](https://github.com/CreateJS/PreloadJS)** Required for external loading of assets. Works with a variety of file-types like JSON, images, JavaScript, Sounds. 
 
+## Installing
+
+In order to use the Core Module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. PreloadJS will need to be included as well.
+
+```html
+<script src="bower_components/preloadjs/lib/preloadjs.min.js"></script>
+<script src="bower_components/cloudkid-framework/dist/core.min.js"></script>
+```
+
 ## Classes
 
 * **[Application](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class)** Main application or game class
