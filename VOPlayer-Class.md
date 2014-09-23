@@ -47,7 +47,7 @@ Cleans up the VOPlayer and remove any references, stops any sounds.
 
 ###captions
 
-* Type: cloudkid.Captions
+* Type: [cloudkid.Captions](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)
 * Default: null
 
 The optional reference to the Caption object.
