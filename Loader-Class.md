@@ -27,3 +27,25 @@ Loader.instance.load("assets/config.json", function(result){
 * Default: 2
 
 The maximum number of simultaneous loads that can happen at the same time. 
+
+
+### cacheManager
+
+* Type: cloudkid.CacheManager
+* Default: instance of cloudkid.CacheManager
+
+The CacheManager is responsible for managing the formatting of URLs and managing the browser cache. If you are attempting to load a file outside of Loader, it would be important to call the `prepare()` method on the CacheManager.
+
+```js
+
+var app = new cloudkid.Application({
+	basePath : 'http://cdn.example.com/',
+	cacheBust : true,
+});
+
+// The prepare method has two parameters, the first is the url, the second 
+// a boolean if the basePath should be applied.
+var url = Loader.instance.cacheManager.prepare("assets/example.txt", true);
+console.log(url); // returns "http://cdn.example.com/assets/example.txt?v=1230912380"
+
+```
