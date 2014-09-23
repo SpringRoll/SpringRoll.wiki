@@ -198,12 +198,12 @@ Optional, additional options that get passed to the constructor of the display b
 
 Add a new display to the list of application display. A display is a specific renderer (CreateJS, PIXI, native) attached to a canvas DOMElement on the stage.
 
-> #### Parameters
-> * **id** _string_ The id attribute of the canvas DOMElement
-> * **displayConstructor** _function_ The function to create the new display from. Options include: `cloudkid.CreateJSDisplay`, `cloudkid.PixiDisplay`, or `cloudkid.GenericDisplay`
-> * **options** _object_ (optional) Display-specific options
-> #### Return
-> _object_ The new display object created.
+**Parameters**
+* **id** _string_ The id attribute of the canvas DOMElement
+* **displayConstructor** _function_ The function to create the new display from. Options include: `cloudkid.CreateJSDisplay`, `cloudkid.PixiDisplay`, or `cloudkid.GenericDisplay`
+* **options** _object_ (optional) Display-specific options
+**Return**
+_object_ The new display object created.
 
 ```js
 var display = Application.instance.addDisplay(
@@ -218,10 +218,11 @@ var display = Application.instance.addDisplay(
 ###getDisplay(id)
 Get an Application's display by id.
 
-> ####Parameters
-> * **id** _string_ The id attribute of the canvas DOMElement
-> ####Return
-> The display object if found, null if not.
+**Parameters**
+* **id** _string_ The id attribute of the canvas DOMElement
+
+**Return**
+The display object if found, null if not.
 
 ```js
 var display = Application.instance.getDisplay("stage");
@@ -231,14 +232,14 @@ Debug.log("Canvas size [" + display.width + ", " + display.height + "]");
 ###getDisplays()
 Get a collection of all the current displays. 
 
-> ####Return
-> _array_ The list of displays
+**Return**
+_array_ The list of displays
 
 ###removeDisplay(id)
 Remove an Application's display by an id.
 
-> ####Parameters
-> * **id** _string_ The id attribute of the canvas DOMElement
+**Parameters**
+* **id** _string_ The id attribute of the canvas DOMElement
 
 ```js
 Application.instance.removeDisplay("stage");
