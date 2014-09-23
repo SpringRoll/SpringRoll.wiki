@@ -10,3 +10,4 @@
 
 * **[Application Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class)**
 * **[Loader Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Loader-Class)**
+* **[Sound Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Class)**
