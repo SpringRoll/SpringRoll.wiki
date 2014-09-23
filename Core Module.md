@@ -27,5 +27,5 @@ In order to use the Core Module, make sure to include the module's JavaScript fi
 
 ## Classes
 
-* **[Application](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class)** Main application or game class
-* **[Loader](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Loader-Class)** External loading of assets
+* **[Application Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class)** Main application or game class
+* **[Loader Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Loader-Class)** External loading of assets
