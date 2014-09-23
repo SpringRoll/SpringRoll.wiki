@@ -4,7 +4,8 @@ Loader is a singleton for interacting with CreateJS's [PreloadJS](https://github
 
 ```js
 Loader.instance.load("assets/config.json", function(result){
-	// Result returned!
+	// Result returned as a LoaderResult
+	var json = result.content; // the load contents
 });
 ```
 
