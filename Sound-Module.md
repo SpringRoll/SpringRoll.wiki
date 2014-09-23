@@ -1,16 +1,26 @@
-# Sound Module
-
 The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://www.createjs.com/#!/SoundJS) which provides the ability to play low-latency audio using the [Web Audio API](https://webaudio.github.io/web-audio-api/) (with a convenient Flash-fallback). This modules reduces the setup needed, takes care of feature detecting and provides important missing features from SoundJS (for instance, the concept of sound "contexts", or groups, to make it much easier to pause or mute all music, sound effects or voice over audio). 
+
+## Features
+
+* Singleton (`cloudkid.Sound.instance`) to manage all sound output
+* Provides sound-grouping, a.k.a. sound "contexts", for muting and pausing groups of sounds
+* Easily configurable, but with defaults for WebAudio with Flash fallback
+
+## Dependencies
+
+* **[SoundJS](https://github.com/CreateJS/SoundJS)** The core sound playback if provided by CreateJS's SoundJS. This library contains the WebAudio and Flash playback functionality. It is required. 
+* **[PreloadJS](https://github.com/CreateJS/PreloadJS)** PreloadJS is require to dynamically load sounds. 
 
 ## Installing
 
 In order to use the Sound module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core. Also, SoundJS and SoundJS's FlashPlugin (if your game plans on providing a Flash fallback **strongly recommended**) will need to be included as well.
 
 ```html
-<script src="js/vendor/soundjs/lib/soundjs.min.js"></script>
-<script src="js/vendor/soundjs/lib/flashplugin.min.js"></script>
-<script src="js/vendor/cloudkid-framework/dist/core.min.js"></script>
-<script src="js/vendor/cloudkid-framework/dist/modules/sound.min.js"></script>
+<script src="bower_components/preloadjs/lib/preloadjs.min.js"></script>
+<script src="bower_components/soundjs/lib/soundjs.min.js"></script>
+<script src="bower_components/soundjs/lib/flashplugin.min.js"></script>
+<script src="bower_components/cloudkid-framework/dist/core.min.js"></script>
+<script src="bower_components/cloudkid-framework/dist/modules/sound.min.js"></script>
 ```
 
 ## Usage
