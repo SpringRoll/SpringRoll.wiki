@@ -42,3 +42,57 @@ captions.play("Alias1");
 // Provide the update to captions
 Application.intance.on('update', captions.update.bind(captions));
 ```
+
+##Methods
+
+###Caption(dictionary[, field])
+Constructor for creating a new Captions object.
+
+**Parameters**
+* **dictionary** _object_ The captions dictionary object. 
+* **field** _createjs.Text|PIXI.Text|PIXI.BitmapText|string|DOMElement_ (optional) the text field to output the caption to. This supports different text field objects include DOM elements. If a string is set as the field parameter, then that should be the id attribute of a DOMElement.
+
+**Example**
+
+Here's an example if a DOMElement was going to display the captions. 
+
+```html
+<div id="captions"></div>
+```
+```js
+var captions = new Captions(dictionary, "captions");
+```
+
+###play(alias[, callback])
+Play a caption by alias.
+
+**Parameters**
+* **alias** _string_ The alias of the caption to play.
+* **callback** _function_ (optional) The callback function to call when finished playing.
+
+###stop()
+Stop the current caption from playing. 
+
+###update(progress)
+Function to update the amount of time elapsed for the caption playback. Call this to advance the caption by a given amount of time.
+
+**Parameters**
+* **progress** _int_ The time elapsed since the last frame update in milliseconds (See Application's update event)
+
+###setDictionary(dictionary)
+Sets the dictionary object to use for captions. This overrides the current dictionary, if present.
+
+**Parameters**
+* **dictionary** _object_ The dictionary object to use for captions.
+
+###hasCaption(alias)
+
+Returns if there is a caption under that alias or not.
+
+** Return ** _boolean_ Whether the caption was found or not
+
+###setMuteAll(muteAll) _static_
+Mute all of the captions objects at once. 
+**Parameters**
+* **muteAll** _boolean_ Whether to mute (true) or unmute (false)
+
