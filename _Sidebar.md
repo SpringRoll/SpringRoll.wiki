@@ -5,6 +5,7 @@
 # Optional Modules
 
 * **[Sound Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Module)**
+* **[Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)**
 
 # Classes
 
