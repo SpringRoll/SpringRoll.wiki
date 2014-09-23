@@ -10,11 +10,13 @@ Loader.instance.load("assets/config.json", function(result){
 
 ## Methods
 
-###load(url, callback, [updateCallback, priority])
+###load(url, callback, [updateCallback[, priority=0]])
 
-> ####Parameters
-> * url _string_ The relative (recommended), root-relative or absolute path to an asset to load.
-> * callback _function_ The path 
+**Parameters**
+* **url** _string_ The relative (recommended), root-relative or absolute path to an asset to load.
+* **callback** _function_ The callback function when the load completes.
+* **updateCallback** _function_ (optional) The callback function on load progress updates. Passes 0-1 as the only parameter.
+* **priority** _int_ (optional) The load priority, generally low is -1, normal is 0 (default) and 1 is high.
 
 ## Properties
 
