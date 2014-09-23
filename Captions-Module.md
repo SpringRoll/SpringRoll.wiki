@@ -88,11 +88,27 @@ Sets the dictionary object to use for captions. This overrides the current dicti
 ###hasCaption(alias)
 
 Returns if there is a caption under that alias or not.
+**Parameters**
+* **alias** _string_ The alias to check against. 
 
-** Return ** _boolean_ Whether the caption was found or not
+**Return** _boolean_ Whether the caption was found or not
+
+
+###getFullCaption(alias, [separator=''])
+
+A utility function for getting the full text of a caption by alias this can be useful for debugging purposes.
+
+**Parameters**
+* **alias** _string_ The alias to check against. 
+* **separator** _string_ (optional) The separation between each line.
 
 ###setMuteAll(muteAll) _static_
 Mute all of the captions objects at once. 
+
 **Parameters**
 * **muteAll** _boolean_ Whether to mute (true) or unmute (false)
 
+###getMuteAll() _static_
+If the captions are all currently muted.
+
+**Return** _boolean_ Whether all captions are muted or not.
