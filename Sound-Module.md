@@ -27,5 +27,5 @@ In order to use the Sound module, make sure to include the module's JavaScript f
 
 ## Classes
 
-* **[Sound Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Class)**  
-* **[VOPlayer Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)**
+* **[Sound Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Class)** The main class for globally playing, managing audio.
+* **[VOPlayer Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)** Responsible for playback of voice-over with optional captions output
