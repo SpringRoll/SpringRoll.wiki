@@ -47,5 +47,8 @@ var app = new cloudkid.Application({
 // a boolean if the basePath should be applied.
 var url = Loader.instance.cacheManager.prepare("assets/example.txt", true);
 console.log(url); // returns "http://cdn.example.com/assets/example.txt?v=1230912380"
-
 ```
+
+## API Documentation
+
+To see the full list of methods available to `cloudkid.Loader` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.Loader.html).
