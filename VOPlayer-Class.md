@@ -37,3 +37,7 @@ player.play([
 	'ForLunch'
 ]);
 ```
+
+## API Documentation
+
+To see the full list of methods available to `cloudkid.VOPlayer` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.VOPlayer.html).
