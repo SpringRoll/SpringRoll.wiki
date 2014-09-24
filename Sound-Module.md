@@ -12,6 +12,8 @@ The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://
 
 * **[SoundJS](https://github.com/CreateJS/SoundJS)** The core sound playback if provided by CreateJS's SoundJS. This library contains the WebAudio and Flash playback functionality. It is required. 
 * **[PreloadJS](https://github.com/CreateJS/PreloadJS)** PreloadJS is require to dynamically load sounds. 
+* **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)** 
+* **[Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)** (optional) If utilizing [VOPlayer](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)'s caption functionality.
 
 ## Installing
 
