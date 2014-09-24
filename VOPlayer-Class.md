@@ -30,37 +30,3 @@ var startAnimation = function()
 };
 player.play(['WouldYouLike', 400, 'Sandwich', startAnimation, 'ForLunch']);
 ```
-
-###stop()
-
-Stop the audio or playlist from playing.
-
-###unloadSound()
-
-Unloads all audio this VOPlayer has played. If `trackSound` is false, this won't do anything. Please see the `trackSound` class property for more information.
-
-###destroy()
-
-Cleans up the VOPlayer and remove any references, stops any sounds.
-
-## Properties
-
-###captions
-
-* Type: [cloudkid.Captions](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)
-* Default: null
-
-The optional reference to the Caption object.
-
-###playing
-
-* Type: boolean
-
-If VOPlayer is currently playing either audio or a timer delay in the playlist.
-
-###trackSound
-
-* Type: boolean
-* Default: false
-
-If the VOPlayer should keep a list of all audio it plays for unloading later.
