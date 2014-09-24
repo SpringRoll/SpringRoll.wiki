@@ -117,4 +117,4 @@ cloudkid.Sound.instance.play("Crash", {
 
 ## API Documentation
 
-To see the full list of methods available to `cloudkid.Sound` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/Sound.html).
+To see the full list of methods available to `cloudkid.Sound` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.Sound.html).
