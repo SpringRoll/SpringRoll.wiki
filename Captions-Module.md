@@ -9,8 +9,8 @@ The Captions module provides a standard way for playing back captions within you
 In order to use the Captions module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core.
 
 ```html
-<script src="bower_components/cloudkid-framework/dist/core.min.js"></script>
-<script src="bower_components/cloudkid-framework/dist/modules/captions.min.js"></script>
+<script src="dist/core.min.js"></script>
+<script src="dist/modules/captions.min.js"></script>
 ```
 
 ## Usage
