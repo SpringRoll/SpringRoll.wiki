@@ -28,5 +28,12 @@ var startAnimation = function()
 {
 	// Show the sandwich on stage!
 };
-player.play(['WouldYouLike', 400, 'Sandwich', startAnimation, 'ForLunch']);
+// Great for creating dynamic/templated audio
+player.play([
+	'WouldYouLike',
+	400, 
+	'Sandwich',
+	startAnimation, 
+	'ForLunch'
+]);
 ```
