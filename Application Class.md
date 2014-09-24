@@ -299,4 +299,6 @@ Application.instance.on('resize', function(width, height){
 });
 ```
 
+## API Documentation
 
+To see the full list of methods available to `cloudkid.Application` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.Application.html).
