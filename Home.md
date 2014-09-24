@@ -11,5 +11,6 @@ The framework consists of a core and a collection of optional modules. These mod
 ### Optional Modules
 
 * **[Sound Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Module)** _dist/modules/sound.js_
+* **[Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)**
 * **[Interface Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Interface-Module)** _dist/modules/interface.js_
  
