@@ -55,7 +55,7 @@ The priority list of plugins for SoundJS to use. For example with the default se
 Before sounds can be played, the Sound module needs know they exist. The `cloudkid.Sound` class has a method called `loadConfig` to add a manifest of sound definitions. See this example:
 
 ```js
-cloudkid.Sound.loadConfig({
+cloudkid.Sound.instance.loadConfig({
 	context: "sfx",
 	path: "sounds/sfx/",
 	soundManifest: [
