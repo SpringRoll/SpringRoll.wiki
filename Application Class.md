@@ -277,6 +277,12 @@ When the application is initialized and ready to use.
 ### destroy
 When the application is destroyed by calling `Application.instance.destroy()`. Other modules and components and listen to the destroy event and do any required clean-up of timers, event listeners, etc. 
 
+### update
+The main frame update, or tick of the application. No need to create your own setInterval, just listen to the update event.
+
+**Arguments**
+* **elapsed** _int_ The number of milliseconds since the last frame update.
+
 ### pause
 The pause event happen whenever a change in either pausing or resuming the Application. 
 
