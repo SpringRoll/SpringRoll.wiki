@@ -14,6 +14,7 @@ The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://
 * **[PreloadJS](https://github.com/CreateJS/PreloadJS)** PreloadJS is require to dynamically load sounds. 
 * **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)** 
 * **[Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)** (optional) If utilizing [VOPlayer](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)'s caption functionality.
+* **[Tasks Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Tasks-Module)** (optional) Preloading a list of sound in one go uses the Tasks module. Additionally, there is a Task subclass for preloading a list of sounds within your TaskManager usage.
 
 ## Installing
 
