@@ -12,6 +12,7 @@ It's assumed that there can only ever be a single `cloudkid.Application` instanc
 
 		<!-- Core is required! -->
 		<script src="bower_components/cloudkid-framework/dist/core.min.js"></script>
+		<script src="bower_components/cloudkid-framework/dist/modules/display-native.min.js"></script>
 	</head>
 	<body>
 		<canvas id="stage" width="600" height="400"></canvas>
@@ -20,7 +21,7 @@ It's assumed that there can only ever be a single `cloudkid.Application` instanc
 			// Create the application, provide additional options
 			var app = new cloudkid.Application({
 				canvasId: "stage",
-				display: cloudkid.GenericDisplay
+				display: cloudkid.NativeDisplay
 			});
 
 			// Listen for when the application
