@@ -202,6 +202,7 @@ Add a new display to the list of application display. A display is a specific re
 * **id** _string_ The id attribute of the canvas DOMElement
 * **displayConstructor** _function_ The function to create the new display from. Options include: `cloudkid.CreateJSDisplay`, `cloudkid.PixiDisplay`, or `cloudkid.GenericDisplay`
 * **options** _object_ (optional) Display-specific options
+
 **Return**
 _object_ The new display object created.
 
@@ -244,6 +245,12 @@ Remove an Application's display by an id.
 ```js
 Application.instance.removeDisplay("stage");
 ```
+
+###calculateDisplaySize(size)
+Calculates the resizing of displays. By default, this limits the new size to the initial aspect ratio of the primary display. Override this if you would like to use a variable aspect ratio without filling the entire area.
+
+**Parameters**
+* **size** _object_ An input & output object with _width_ and _height_ properties, set to the size of the window/DOM element that the application is resizing to fit. Set the properties on `size` instead of returning any values.
 
 ## Events
 
