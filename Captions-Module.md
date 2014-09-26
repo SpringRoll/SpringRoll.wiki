@@ -43,6 +43,9 @@ var field = new createjs.Text("",
 	"#000000"
 );
 
+// add the text field
+Application.instance.display.stage.addChild(field);
+
 // Create the captions object
 var captions = new cloudkid.Captions(dictionary, field);
 captions.play("Alias1");
