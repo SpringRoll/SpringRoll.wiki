@@ -19,11 +19,13 @@ Creating a caption is pretty straightforward. Captions will work with both Creat
 
 ```js
 var dictionary = {
+	// Single line captions
 	"Alias1": [{
 		"start":0, 
-		"end":2000, 
+		"end":2000, // times in milliseconds
 		"content":"Ohh that looks awesome!"
 	}],
+	// multi-line caption
 	"Alias2": [{
 		"start":0, 
 		"end":2000, 
@@ -36,7 +38,10 @@ var dictionary = {
 };
 
 // Create a next text field for your renderer
-var field = new createjs.Text("", "bold 18px Helvetica, sans-serif", "#000000");
+var field = new createjs.Text("", 
+	"bold 18px Helvetica, sans-serif", 
+	"#000000"
+);
 
 // Create the captions object
 var captions = new cloudkid.Captions(dictionary, field);
