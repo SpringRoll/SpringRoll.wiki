@@ -84,11 +84,30 @@ cloudkid.Sound.instance.play("Crash");
 
 ## Preloading Sounds
 
-If a sound is played via `cloudkid.Sound.instance.play(alias)` and the audio file has not been loaded, it will automatically load and stream the sound. Lazy loading audio is not desirable in many situation, so the audio files will need to be preloaded before they're played. 
+If a sound is played via `cloudkid.Sound.instance.play(alias)` and the audio file has not been loaded, it will automatically load and play the sound. Lazy loading audio is not desirable in many situations, so the audio files should be preloaded before they're played when possible.
 
 ```js
+// no optional dependencies used
+cloudkid.Sound.instance.preloadSound("water", function() {
+	// water sound is ready to go!
+});
+```
+
+```js
+// uses the Tasks module
 cloudkid.Sound.instance.preload(["Water", "Crash", "Bang"], function(){
 	// The sound aliases are ready to use!
+});
+```
+
+```js
+// uses the Tasks module
+var tasks = [];
+tasks.push(new cloudkid.SoundListTask("preloading my sounds", ["Water", "Crash", "Bang"], function(){
+	// The sound aliases are ready to use!
+}));
+cloudkid.TaskManager.process(tasks, function(){
+	// All preloading tasks complete!
 });
 ```
 
@@ -108,11 +127,11 @@ cloudkid.Sound.instance.play("Crash", {
 
 * **complete** _function (default:null)_ The optional function to call when the sound is done.
 * **start** _function (default:null)_ The optional function to call when the sound has started playing.
-* **interrupt** _boolean (default:false)_ If the sound should interrupt previous sounds (SoundJS parameter)
-* **delay** _number (default:0)_ The delay to play the sound at in milliseconds(SoundJS parameter)
-* **offset** _number (default:0)_ The offset into the sound to play in milliseconds(SoundJS parameter)
-* **loop** _int (default: 0)_ How many times the sound should loop. Use -1 (or true) for infinite loops (SoundJS parameter). Default is no looping.
-* **volume** _number (default:null)_ The volume to play the sound at (0 to 1). Omit to use the default for the sound.
+* **interrupt** _boolean (default:false)_ If the sound should interrupt previous sounds
+* **delay** _number (default:0)_ The delay to play the sound at in milliseconds
+* **offset** _number (default:0)_ The offset into the sound to play in milliseconds
+* **loop** _int (default: 0)_ How many times the sound should loop. Use -1 (or true) for infinite loops. Default is no looping.
+* **volume** _number (default:null)_ The volume to play the sound at (0 to 1). Omit to use the default specified in the sound manifest for the sound.
 * **pan** _number (default:0)_ The panning to start the sound at (-1 to 1). Default is centered (0).
 
 ## API Documentation
