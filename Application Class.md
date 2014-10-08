@@ -151,12 +151,12 @@ Debug.warn("Warning trace"); // 3 = Shown
 Debug.error("Erroring trace");  // 4 = Shown
 ```
 
-### options.ip
+### options.debugRemote
 
 * Type: string
 * Default: null
 
-The `Debug` class (see `options.debug` above) can support remote debugging over the network using JavaScript's WebSockets. For older Android tablets which don't support remote debugging, you can specify the local network IP address and any logs sent through `Debug` will be broadcasted to that IP address.
+The `Debug` class (see `options.debug` above) can support remote debugging over the network using JavaScript's WebSockets. For older Android tablets which don't support remote debugging, you can specify the local network IP address or host name and any logs sent through `Debug` will be broadcasted to that IP address.
 
 ### options.queryStringParameters
 
