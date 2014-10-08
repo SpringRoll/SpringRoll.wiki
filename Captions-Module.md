@@ -50,3 +50,9 @@ Application.instance.display.stage.addChild(field);
 var captions = new cloudkid.Captions(dictionary, field);
 captions.play("Alias1");
 ```
+
+## CaptionCreator App
+
+If you aren't interested in creating a bunch of JSON captions by hand, we've created a handy tool for building captions for your project. [Download](https://github.com/CloudKidStudio/CaptionCreator/releases) the CaptionCreator app for your desktop. 
+
+![CaptionCreator preview](https://s3.amazonaws.com/cloudkid/CaptionCreator.png)
