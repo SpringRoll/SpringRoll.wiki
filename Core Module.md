@@ -29,3 +29,7 @@ In order to use the Core Module, make sure to include the module's JavaScript fi
 
 * **[Application Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class)** Main application or game class
 * **[Loader Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Loader-Class)** External loading of assets
+
+## Workflows
+
+* **[Remote Debugging](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Remote-Debugging)** How to use remote debugging
