@@ -14,3 +14,7 @@
 * **[Loader Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Loader-Class)**
 * **[Sound Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Class)**
 * **[VOPlayer Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)**
+
+# Workflows 
+
+* **[Remote Debugging](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Remote-Debugging)
