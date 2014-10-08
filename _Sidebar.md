@@ -17,4 +17,4 @@
 
 # Workflows 
 
-* **[Remote Debugging](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Remote-Debugging)
+* **[Remote Debugging](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Remote-Debugging)**
