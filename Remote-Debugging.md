@@ -4,7 +4,7 @@ Remote debugging allows the developer to send console logs over a network on int
 
 To use remote debugging, you'll need to install and launch **[RemoteTrace](https://github.com/CloudKidStudio/RemoteTrace/releases)** on the computer that will receive your logs. Please download the appropriate binary for your platform. 
 
-Both the device you're debugging on and the computer with RemoteTrace installed need to be on the same local area network. RemoteTrace is the recommended method for remote debugging since logs are sent over the local network and this is much faster than JSConsole. **The debugging device must be able to use [WebSockets](http://caniuse.com/#feat=websockets)**, if it doesn't use the JSConsole Method.
+Both the device you're debugging on and the computer with RemoteTrace installed need to be on the same local area network. RemoteTrace is the recommended method for remote debugging since logs are sent over the local network and this is much faster than JSConsole. **The debugging device must be able to use [WebSockets](http://caniuse.com/#feat=websockets)**, if it doesn't, then you should use the JSConsole Method.
 
 Make sure that [debug](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class#optionsdebug) and [debugRemote](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class#optionsdebugremote) are set as Application options when your application is created. For instance:
 
@@ -29,4 +29,4 @@ Debug.error("Error or fatal trace");
 
 ## JSConsole Method
 
-JSConsole is a handy too if your browser doesn't support WebSockets. The core `Debug` class provides supports for outputting logs to JSConsole. Use [this guide](http://jsconsole.com/remote-debugging.html) to setup. Just include the `<script>` that JSConsole gives you and start debugging.
+JSConsole is a handy option too, if your browser doesn't support WebSockets. The core `Debug` class provides support for outputting clean looking logs to JSConsole. Use [this guide](http://jsconsole.com/remote-debugging.html) to setup. Just include the `<script>` that JSConsole gives you and start debugging.
