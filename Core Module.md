@@ -22,7 +22,7 @@ In order to use the Core Module, make sure to include the module's JavaScript fi
 
 ```html
 <script src="bower_components/preloadjs/lib/preloadjs.min.js"></script>
-<script src="bower_components/cloudkid-framework/dist/core.min.js"></script>
+<script src="bower_components/springroll/dist/core.min.js"></script>
 ```
 
 ## Classes
