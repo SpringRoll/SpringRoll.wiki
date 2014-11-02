@@ -2,8 +2,8 @@ The Interface module provides a standard way handling the initial sizing and res
 
 ## Dependencies
 
-* **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)** 
-* **[CreateJS Display Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/CreateJS-Display-Module)** or **[PIXI Display Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/PIXI-Display-Module)**
+* **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** 
+* **[CreateJS Display Module](https://github.com/SpringRoll/SpringRoll/wiki/CreateJS-Display-Module)** or **[PIXI Display Module](https://github.com/SpringRoll/SpringRoll/wiki/PIXI-Display-Module)**
 
 ## Installing
 
@@ -61,6 +61,6 @@ var designedSize = {
 	maxWidth: 1536
 };
 
-var stage = Application.instance.display.stage;
-var scaler = new UIScaler(stage, designedSize, items);
+var stage = springroll.Application.instance.display.stage;
+var scaler = new springroll.UIScaler(stage, designedSize, items);
 ```
