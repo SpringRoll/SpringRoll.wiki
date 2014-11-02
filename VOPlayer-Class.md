@@ -1,9 +1,9 @@
-The VOPlayer class lives within the Sound Module and uses the [Sound Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Class) (and optionally the [Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)) to play voice-over audio. This is great for paying instructions.
+The VOPlayer class lives within the Sound Module and uses the [Sound Class](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Class) (and optionally the [Captions Module](https://github.com/SpringRoll/SpringRoll/wiki/Captions-Module)) to play voice-over audio. This is great for paying instructions.
 
 ## Usage
 
 ```js
-var player = new cloudkid.VOPlayer();
+var player = new springroll.VOPlayer();
 player.play('IntroLine', function(){
 	// Line is finished
 });
@@ -23,7 +23,7 @@ player.play('IntroLine', function(){
 In this example a sound "WouldYouLike" is played, followed by 400 milliseconds of silence, then a sound "Sandwich", then a function call, finally the sound "ForLunch";
 
 ```js
-var player = new cloudkid.VOPlayer();
+var player = new springroll.VOPlayer();
 var startAnimation = function()
 {
 	// Show the sandwich on stage!
@@ -40,4 +40,4 @@ player.play([
 
 ## API Documentation
 
-To see the full list of methods available to `cloudkid.VOPlayer` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.VOPlayer.html).
+To see the full list of methods available to `springroll.VOPlayer` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.VOPlayer.html).
