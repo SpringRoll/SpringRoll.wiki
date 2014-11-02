@@ -6,15 +6,15 @@ The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://
 * Provides sound-grouping, a.k.a. sound "contexts", for muting and pausing groups of sounds
 * Easily configurable, but with defaults for WebAudio with Flash fallback
 * Voice-over player (`cloudkid.VOPlayer`) for playing a list of sounds
-* `VOPlayer` supports playing captions, if available ([Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module) is required)
+* `VOPlayer` supports playing captions, if available ([Captions Module](https://github.com/SpringRoll/SpringRoll/wiki/Captions-Module) is required)
 
 ## Dependencies
 
 * **[SoundJS](https://github.com/CreateJS/SoundJS)** The core sound playback if provided by CreateJS's SoundJS. This library contains the WebAudio and Flash playback functionality. It is required. 
 * **[PreloadJS](https://github.com/CreateJS/PreloadJS)** PreloadJS is require to dynamically load sounds. 
-* **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)** 
-* **[Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)** (optional) If utilizing [VOPlayer](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)'s caption functionality.
-* **[Tasks Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Tasks-Module)** (optional) Preloading a list of sound in one go uses the Tasks module. Additionally, there is a Task subclass for preloading a list of sounds within your TaskManager usage.
+* **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** 
+* **[Captions Module](https://github.com/SpringRoll/SpringRoll/wiki/Captions-Module)** (optional) If utilizing [VOPlayer](https://github.com/SpringRoll/SpringRoll/wiki/VOPlayer-Class)'s caption functionality.
+* **[Tasks Module](https://github.com/SpringRoll/SpringRoll/wiki/Tasks-Module)** (optional) Preloading a list of sound in one go uses the Tasks module. Additionally, there is a Task subclass for preloading a list of sounds within your TaskManager usage.
 
 ## Installing
 
@@ -30,5 +30,5 @@ In order to use the Sound module, make sure to include the module's JavaScript f
 
 ## Classes
 
-* **[Sound Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Class)** The main class for globally playing, managing audio.
-* **[VOPlayer Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)** Responsible for playback of voice-over with optional captions output
+* **[Sound Class](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Class)** The main class for globally playing, managing audio.
+* **[VOPlayer Class](https://github.com/SpringRoll/SpringRoll/wiki/VOPlayer-Class)** Responsible for playback of voice-over with optional captions output
