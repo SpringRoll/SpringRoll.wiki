@@ -1,8 +1,8 @@
-Application is the first class you need to create to get started using the framework. Application is included in the core and accessible from the namespace `cloudkid.Application`.
+Application is the first class you need to create to get started using the framework. Application is included in the core and accessible from the namespace `springroll.Application`.
 
 ## Usage
 
-It's assumed that there can only ever be a single `cloudkid.Application` instance created. It's possible to get the singleton instance via `cloudkid.Application.instance`. Here's a basic HTML page setup.
+It's assumed that there can only ever be a single `springroll.Application` instance created. It's possible to get the singleton instance via `springroll.Application.instance`. Here's a basic HTML page setup.
 
 ```html
 <html>
@@ -11,17 +11,17 @@ It's assumed that there can only ever be a single `cloudkid.Application` instanc
 		<script src="bower_components/preloadjs/lib/preloadjs.min.js"></script>
 
 		<!-- Core is required! -->
-		<script src="bower_components/cloudkid-framework/dist/core.min.js"></script>
-		<script src="bower_components/cloudkid-framework/dist/modules/display-native.min.js"></script>
+		<script src="bower_components/springroll/dist/core.min.js"></script>
+		<script src="bower_components/springroll/dist/modules/display-native.min.js"></script>
 	</head>
 	<body>
 		<canvas id="stage" width="600" height="400"></canvas>
 		<script>
 
 			// Create the application, provide additional options
-			var app = new cloudkid.Application({
+			var app = new springroll.Application({
 				canvasId: "stage",
-				display: cloudkid.NativeDisplay
+				display: springroll.NativeDisplay
 			});
 
 			// Listen for when the application
@@ -37,14 +37,14 @@ It's assumed that there can only ever be a single `cloudkid.Application` instanc
 
 ## Options
 
-The application provides options to be passed in through the constructor (e.g., `new cloudkid.Application(options)`). 
+The application provides options to be passed in through the constructor (e.g., `new springroll.Application(options)`). 
 
 ### options.fps
 
 * Type: int
 * Default: 60
 
-The number of frames per second that Application attempts to run at. If you're using CreateJS assets which are animated at a specific frame (say 15 fps), it's better to use CloudKid's fork of [EaselJS](https://github.com/CloudKidStudio/EaselJS) which allows for framerate-independent MovieClips. 
+The number of frames per second that Application attempts to run at. If you're using CreateJS assets which are animated at a specific frame (say 15 fps), it's better to use SpringRoll's fork of [EaselJS](https://github.com/SpringRoll/EaselJS) which allows for framerate-independent MovieClips. 
 
 ### options.raf
 
@@ -76,7 +76,7 @@ Every time once of those assets changes, simply increment the version number. Th
 Similar to `versionFile` but all file request are given a unique query string to ensure that **every** load invalidates the web browser's cache. This should be use only for development and debugging purposes only!
 
 ```js
-var app = new cloudkid.Application({
+var app = new springroll.Application({
 	cacheBust: true
 });
 
@@ -97,7 +97,7 @@ app.on('init', function(){
 The prepended path to any files being loaded by the `Loader` class. Normally, all assets are loaded relatively from the HTML file where the Application was created. The `basePath` option can allow for absolute path where to load the assets from. This could be used, for example, to load all your assets from a CDN. 
 
 ```js
-var app = new cloudkid.Application({
+var app = new springroll.Application({
 	basePath: 'http://cdn.example.com/'
 });
 
@@ -139,7 +139,7 @@ Most debugging in JavaScript is done using the `console` API. This can trace out
 If you use `Debug` in your Application (see `options.debug` above), the minimum log level to can be useful to filter log spamming. A value of 0 (default) shows all log types sent with `Debug.log()`,`Debug.debug()`, `Debug.info()`, `Debug.warn()` and `Debug.error()`. A value of 4, by comparison, will only show log types sent from `Debug.error()`. 
 
 ```js
-var app = new cloudkid.Application({
+var app = new springroll.Application({
 	debug: true, // required to use minLogLevel
 	minLogLevel: 2
 });
@@ -184,7 +184,7 @@ The DOM element id to use as the default display. Requires `options.display` to 
 * Type: function
 * Default: null
 
-The JavaScript "class" to use when creating a new display. Options could include `cloudkid.CreateJSDisplay` for a CreateJS canvas renderer, `cloudkid.PixiDisplay` for a PixiJS canvas renderer, or `cloudkid.GenericDisplay` for a native canvas renderer.
+The JavaScript "class" to use when creating a new display. Options could include `springroll.CreateJSDisplay` for a CreateJS canvas renderer, `springroll.PixiDisplay` for a PixiJS canvas renderer, or `springroll.GenericDisplay` for a native canvas renderer.
 
 ### options.displayOptions
 
@@ -201,7 +201,7 @@ Add a new display to the list of application display. A display is a specific re
 
 **Parameters**
 * **id** _string_ The id attribute of the canvas DOMElement
-* **displayConstructor** _function_ The function to create the new display from. Options include: `cloudkid.CreateJSDisplay`, `cloudkid.PixiDisplay`, or `cloudkid.GenericDisplay`
+* **displayConstructor** _function_ The function to create the new display from. Options include: `springroll.CreateJSDisplay`, `springroll.PixiDisplay`, or `springroll.GenericDisplay`
 * **options** _object_ (optional) Display-specific options
 
 **Return**
@@ -210,7 +210,7 @@ _object_ The new display object created.
 ```js
 var display = Application.instance.addDisplay(
 	"stage", 
-	cloudkid.CreateJSDisplay, {
+	springroll.CreateJSDisplay, {
 		clearView: true,
 		mouseOverRate: 20
 	}
@@ -315,4 +315,4 @@ Application.instance.on('resize', function(width, height){
 
 ## API Documentation
 
-To see the full list of methods available to `cloudkid.Application` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.Application.html).
+To see the full list of methods available to `springroll.Application` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.Application.html).
