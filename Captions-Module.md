@@ -2,7 +2,7 @@ The Captions module provides a standard way for playing back captions within you
 
 ## Dependencies
 
-* **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)** 
+* **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** 
 
 ## Installing
 
@@ -47,12 +47,12 @@ var field = new createjs.Text("",
 Application.instance.display.stage.addChild(field);
 
 // Create the captions object
-var captions = new cloudkid.Captions(dictionary, field);
+var captions = new springroll.Captions(dictionary, field);
 captions.play("Alias1");
 ```
 
 ## CaptionCreator App
 
-If you aren't interested in creating a bunch of JSON captions by hand, we've created a handy tool for building captions for your project. [Download](https://github.com/CloudKidStudio/CaptionCreator/releases) the CaptionCreator app for your desktop. 
+If you aren't interested in creating a bunch of JSON captions by hand, we've created a handy tool for building captions for your project. [Download](https://github.com/SpringRoll/CaptionCreator/releases) the CaptionCreator app for your desktop. 
 
 ![CaptionCreator preview](https://s3.amazonaws.com/cloudkid/CaptionCreator.png)
