@@ -1,20 +1,20 @@
 # Required Modules
 
-* **[Core Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Core-Module)**
+* **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)**
 
 # Optional Modules
 
-* **[Sound Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Module)**
-* **[Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)**
-* **[Interface Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Interface-Module)**
+* **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)**
+* **[Captions Module](https://github.com/SpringRoll/SpringRoll/wiki/Captions-Module)**
+* **[Interface Module](https://github.com/SpringRoll/SpringRoll/wiki/Interface-Module)**
 
 # Classes
 
-* **[Application Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Application-Class)**
-* **[Loader Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Loader-Class)**
-* **[Sound Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Class)**
-* **[VOPlayer Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/VOPlayer-Class)**
+* **[Application Class](https://github.com/SpringRoll/SpringRoll/wiki/Application-Class)**
+* **[Loader Class](https://github.com/SpringRoll/SpringRoll/wiki/Loader-Class)**
+* **[Sound Class](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Class)**
+* **[VOPlayer Class](https://github.com/SpringRoll/SpringRoll/wiki/VOPlayer-Class)**
 
 # Workflows 
 
-* **[Remote Debugging](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Remote-Debugging)**
+* **[Remote Debugging](https://github.com/SpringRoll/SpringRoll/wiki/Remote-Debugging)**
