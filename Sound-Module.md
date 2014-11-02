@@ -21,11 +21,11 @@ The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://
 In order to use the Sound module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core. Also, SoundJS and SoundJS's FlashPlugin (if your game plans on providing a Flash fallback **strongly recommended**) will need to be included as well.
 
 ```html
-<script src="preloadjs/lib/preloadjs.min.js"></script>
-<script src="soundjs/lib/soundjs.min.js"></script>
-<script src="soundjs/lib/flashplugin.min.js"></script>
-<script src="dist/core.min.js"></script>
-<script src="dist/modules/sound.min.js"></script>
+<script src="bower_components/preloadjs/lib/preloadjs.min.js"></script>
+<script src="bower_components/soundjs/lib/soundjs.min.js"></script>
+<script src="bower_components/soundjs/lib/flashplugin.min.js"></script>
+<script src="bower_components/springroll/dist/core.min.js"></script>
+<script src="bower_components/springroll/dist/modules/sound.min.js"></script>
 ```
 
 ## Classes
