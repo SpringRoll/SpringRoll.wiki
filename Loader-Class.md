@@ -1,4 +1,4 @@
-Loader is a singleton for interacting with CreateJS's [PreloadJS](https://github.com/CreateJS/PreloadJS). Some of the features of Loader include, browser cache control, priority queuing and setting simultaneous maximum downloads. Loader is included in the Core Module and accessible from the namespace `cloudkid.Loader`.
+Loader is a singleton for interacting with CreateJS's [PreloadJS](https://github.com/CreateJS/PreloadJS). Some of the features of Loader include, browser cache control, priority queuing and setting simultaneous maximum downloads. Loader is included in the Core Module and accessible from the namespace `springroll.Loader`.
 
 ## Usage
 
@@ -31,14 +31,14 @@ The maximum number of simultaneous loads that can happen at the same time.
 
 ### cacheManager
 
-* Type: cloudkid.CacheManager
-* Default: instance of cloudkid.CacheManager
+* Type: springroll.CacheManager
+* Default: instance of springroll.CacheManager
 
 The CacheManager is responsible for managing the formatting of URLs and managing the browser cache. If you are attempting to load a file outside of Loader, it would be important to call the `prepare()` method on the CacheManager.
 
 ```js
 
-var app = new cloudkid.Application({
+var app = new springroll.Application({
 	basePath : 'http://cdn.example.com/',
 	cacheBust : true,
 });
@@ -51,4 +51,4 @@ console.log(url); // returns "http://cdn.example.com/assets/example.txt?v=123091
 
 ## API Documentation
 
-To see the full list of methods available to `cloudkid.Loader` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.Loader.html).
+To see the full list of methods available to `springroll.Loader` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.Loader.html).
