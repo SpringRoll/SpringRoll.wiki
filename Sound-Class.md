@@ -1,10 +1,10 @@
-The Sound module is a singleton and is globally available throughout your application. After initialize this object, it is accessible through `cloudkid.Sound.instance`. 
+The Sound module is a singleton and is globally available throughout your application. After initialize this object, it is accessible through `springroll.Sound.instance`. 
 
 ## Setup
 
 Using the `Sound.init(options)` setup:
 ```js
-cloudkid.Sound.init({
+springroll.Sound.init({
 	// The path to the flashplugin.swf that
 	// comes with SoundJS, this provides the
 	// Web Audio API fallback support on
@@ -17,7 +17,7 @@ cloudkid.Sound.init({
 ```
 Or alternately, with no options `Sound.init(readyCallback)`:
 ```js
-cloudkid.Sound.init(function(){
+springroll.Sound.init(function(){
 	// Sound is ready to use!
 });
 ```
@@ -52,10 +52,10 @@ The priority list of plugins for SoundJS to use. For example with the default se
 
 ## Loading Sounds
 
-Before sounds can be played, the Sound module needs know they exist. The `cloudkid.Sound` class has a method called `loadConfig` to add a manifest of sound definitions. See this example:
+Before sounds can be played, the Sound module needs know they exist. The `springroll.Sound` class has a method called `loadConfig` to add a manifest of sound definitions. See this example:
 
 ```js
-cloudkid.Sound.instance.loadConfig({
+springroll.Sound.instance.loadConfig({
 	context: "sfx",
 	path: "sounds/sfx/",
 	soundManifest: [
@@ -66,13 +66,13 @@ cloudkid.Sound.instance.loadConfig({
 });
 
 // Sound can now be played!
-cloudkid.Sound.instance.play("Crash");
+springroll.Sound.instance.play("Crash");
 ```
 
 **Configuration Properties**
 
 * **context** _string_ The user-defined sound group to add the sounds to. The context can be used to call `setContextMute`, `setContextVolume`, etc to control all sounds within the context. 
-* **path** _string_ The relative folder-path to the audio files. If a `basePath` is defined on the `cloudkid.Application` instance, this is automatically prepended to this path.
+* **path** _string_ The relative folder-path to the audio files. If a `basePath` is defined on the `springroll.Application` instance, this is automatically prepended to this path.
 * **soundManifest** _array_ The collection of sound definition resources (either an object or a string).
 
 **Sound Definition Properties**
@@ -84,18 +84,18 @@ cloudkid.Sound.instance.play("Crash");
 
 ## Preloading Sounds
 
-If a sound is played via `cloudkid.Sound.instance.play(alias)` and the audio file has not been loaded, it will automatically load and play the sound. Lazy loading audio is not desirable in many situations, so the audio files should be preloaded before they're played when possible.
+If a sound is played via `springroll.Sound.instance.play(alias)` and the audio file has not been loaded, it will automatically load and play the sound. Lazy loading audio is not desirable in many situations, so the audio files should be preloaded before they're played when possible.
 
 ```js
 // no optional dependencies used
-cloudkid.Sound.instance.preloadSound("water", function() {
+springroll.Sound.instance.preloadSound("water", function() {
 	// water sound is ready to go!
 });
 ```
 
 ```js
 // uses the Tasks module
-cloudkid.Sound.instance.preload(["Water", "Crash", "Bang"], function(){
+springroll.Sound.instance.preload(["Water", "Crash", "Bang"], function(){
 	// The sound aliases are ready to use!
 });
 ```
@@ -103,10 +103,10 @@ cloudkid.Sound.instance.preload(["Water", "Crash", "Bang"], function(){
 ```js
 // uses the Tasks module
 var tasks = [];
-tasks.push(new cloudkid.SoundListTask("preloading my sounds", ["Water", "Crash", "Bang"], function(){
+tasks.push(new springroll.SoundListTask("preloading my sounds", ["Water", "Crash", "Bang"], function(){
 	// The sound aliases are ready to use!
 }));
-cloudkid.TaskManager.process(tasks, function(){
+springroll.TaskManager.process(tasks, function(){
 	// All preloading tasks complete!
 });
 ```
@@ -116,7 +116,7 @@ cloudkid.TaskManager.process(tasks, function(){
 The `play()` method is the best way to to play a sound by alias. There are a number of additional options that are provided to control the playback of sounds.
 
 ```js
-cloudkid.Sound.instance.play("Crash", {
+springroll.Sound.instance.play("Crash", {
 	complete: function(){ 
 		// Finished playing "Crash"
 	}
@@ -136,4 +136,4 @@ cloudkid.Sound.instance.play("Crash", {
 
 ## API Documentation
 
-To see the full list of methods available to `cloudkid.Sound` please see the full [documentation](https://cloudkidstudio.github.io/CloudKidFramework/classes/cloudkid.Sound.html).
+To see the full list of methods available to `springroll.Sound` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.Sound.html).
