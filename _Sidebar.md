@@ -7,6 +7,7 @@
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)**
 * **[Captions Module](https://github.com/SpringRoll/SpringRoll/wiki/Captions-Module)**
 * **[Interface Module](https://github.com/SpringRoll/SpringRoll/wiki/Interface-Module)**
+* **[Translate Module](https://github.com/SpringRoll/SpringRoll/wiki/Translate-Module)**
 
 # Classes
 
