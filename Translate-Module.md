@@ -22,17 +22,11 @@ Creating the Language singleton is easy, and just requires one configuration obj
 var config = {
 	"default":"en",
 	"replace":"%LANG%",
-	"languages":{
-		"en":{
-			"name":"English"
-		},
-		"es":{
-			"name":"Español"
-		},
-		"en-gb":{
-			"name":"English (Great Britain)"
-		}
-	}
+	"languages":[
+		"en",
+		"es",
+		"en-gb"
+	]
 };
 
 // Create the Language object
