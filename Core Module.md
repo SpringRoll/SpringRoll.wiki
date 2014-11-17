@@ -33,4 +33,4 @@ In order to use the Core Module, make sure to include the module's JavaScript fi
 ## Workflows
 
 * **[Remote Debugging](https://github.com/SpringRoll/SpringRoll/wiki/Remote-Debugging)** How to use remote debugging
-* **[namespace() & include()](https://github.com/SpringRoll/SpringRoll/wiki/namespace-include)**
+* **[namespace() & include()](https://github.com/SpringRoll/SpringRoll/wiki/include()-&-namespace())**
