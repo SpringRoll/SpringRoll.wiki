@@ -20,3 +20,4 @@
 
 * **[Remote Debugging](https://github.com/SpringRoll/SpringRoll/wiki/Remote-Debugging)**
 * **[Spritesheets](https://github.com/SpringRoll/SpringRoll/wiki/Spritesheet-Tools)**
+* **[namespace() & include()](https://github.com/SpringRoll/SpringRoll/wiki/include()-&-namespace())**
