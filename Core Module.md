@@ -34,3 +34,4 @@ In order to use the Core Module, make sure to include the module's JavaScript fi
 
 * **[Remote Debugging](https://github.com/SpringRoll/SpringRoll/wiki/Remote-Debugging)** How to use remote debugging
 * **[namespace() & include()](https://github.com/SpringRoll/SpringRoll/wiki/include()-&-namespace())**
+* **[Extending SpringRoll](https://github.com/SpringRoll/SpringRoll/wiki/Extending-SpringRoll]**
