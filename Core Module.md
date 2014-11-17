@@ -29,6 +29,7 @@ In order to use the Core Module, make sure to include the module's JavaScript fi
 
 * **[Application Class](https://github.com/SpringRoll/SpringRoll/wiki/Application-Class)** Main application or game class
 * **[Loader Class](https://github.com/SpringRoll/SpringRoll/wiki/Loader-Class)** External loading of assets
+* **[namespace() and include()](https://github.com/SpringRoll/SpringRoll/wiki/namespace-include)**
 
 ## Workflows
 
