@@ -51,8 +51,8 @@ var captions = new springroll.Captions(dictionary, field);
 captions.play("Alias1");
 ```
 
-## CaptionCreator App
+## SpringRoll Studio
 
-If you aren't interested in creating a bunch of JSON captions by hand, we've created a handy tool for building captions for your project. [Download](https://github.com/SpringRoll/CaptionCreator/releases) the CaptionCreator app for your desktop. 
+If you aren't interested in creating a bunch of JSON captions by hand, we've created a handy tool for building captions for your project. [Download](https://github.com/SpringRoll/SpringRollStudio/releases) the SpringRoll Studio app for your desktop (Windows and OS X). 
 
-![CaptionCreator preview](https://s3.amazonaws.com/cloudkid/CaptionCreator.png)
+![CaptionCreator preview](https://s3.amazonaws.com/cloudkid/SpringRollStudio-CaptionCreator.png)
