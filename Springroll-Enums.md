@@ -1,4 +1,4 @@
-# [Oracle's article on Java enums](http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html) defines an enum type as a "special data type that enables for a variable to be a set of predefined constants. The variable must be equal to one of the values that have been predefined for it."
+[Oracle's article on Java enums](http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html) defines an enum type as a "special data type that enables for a variable to be a set of predefined constants. The variable must be equal to one of the values that have been predefined for it."
 
 A simple example might be compass directions (NORTH, SOUTH, etc):
 
