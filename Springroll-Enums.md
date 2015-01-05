@@ -1,4 +1,4 @@
-[Oracle's article on Java enums](http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html) defines an enum type as a "special data type that enables for a variable to be a set of predefined constants. The variable must be equal to one of the values that have been predefined for it."
+# [Oracle's article on Java enums](http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html) defines an enum type as a "special data type that enables for a variable to be a set of predefined constants. The variable must be equal to one of the values that have been predefined for it."
 
 A simple example might be compass directions (NORTH, SOUTH, etc):
 
@@ -79,7 +79,7 @@ However, "Programmer-B" remembers the cardinal directions with the mnemonic "nev
     // that they could use .NORTH, .SOUTH, etc. to fix the bug. 
     moveCharacter(Direction.EAST);
 
-== Stringly Typed Savior  ==
+##Stringly Typed Savior
 Enums also solve ["stringly" typed variables](http://blog.codinghorror.com/new-programming-jargon/). 
 
 The code could be written as <code>moveCharacter("east")</code> but is incredible cumbersome for many reasons, including 
@@ -90,7 +90,7 @@ An enum, <code>Direction.EST</code> will let you know the value is incorrect ''r
 
 
 
-== Console/Debugging Advantage ==
+##Console/Debugging Advantage
 One other thing that makes enums great, is that they print out the string value when logged, so if you're trouble shooting the <code>moveCharacter</code> function...
 
  moveCharacter = function(direction)
@@ -105,7 +105,7 @@ One other thing that makes enums great, is that they print out the string value 
 
 
 
-== A few notes on Springroll's implementation ==
+##A few notes on Springroll's implementation
 You can specify an initial value to increment-from like so, thus creating a 1-4 Enum for Directions:
  var Direction = new springroll.Enum(
      {
@@ -119,7 +119,7 @@ You can specify an initial value to increment-from like so, thus creating a 1-4 
 
 
 You can also enter values for every item.
-Say you wanted to accept both <code>moveCharacter(Direction.NORTH</code> ''and'' <code>moveCharacter(Direction.UP</code>, you could define the Enum as: 
+Say you wanted to accept both <code>moveCharacter(Direction.NORTH</code> _and_ <code>moveCharacter(Direction.UP</code>, you could define the Enum as: 
  var Direction = new springroll.Enum(
  {
      "NORTH",
