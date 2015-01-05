@@ -72,8 +72,9 @@ moveCharacter = function(direction)
 // With ints, the code goes South according to Programer-A's code, 
 // but East according to Programer-B's mind/mnemonic,
 // and when Programer-C has to edit the code during bug testing,
-// they won't have any idea what direction the character is going (or even, 
-// if it IS a direction? Is 1 the amount of spaces? Is one the ID for the character in a array?)
+// they won't have any idea what direction the character is going 
+// (or even, if it IS a direction? Is 1 the amount of spaces? Is
+// 1 the ID for the character in a array?)
 moveCharacter(1);
 
 // Using an Enum value, 
