@@ -77,9 +77,9 @@ moveCharacter = function(direction)
 // 1 the ID for the character in a array?)
 moveCharacter(1);
 
-// Using an Enum value, 
-// Both A and B programers send the character in the direction they intended,
-// and Programer-C doesn't have to guess the meaning, value, and is given the hint
+// Using an Enum value, Both A and B programers send the 
+// character in the direction they intended, and Programer-C 
+// doesn't have to guess the meaning, value, and is given the hint
 // that they could use .NORTH, .SOUTH, etc. to fix the bug. 
 moveCharacter(Direction.EAST);
 ```
