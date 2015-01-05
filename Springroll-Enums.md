@@ -3,8 +3,8 @@
 A simple example might be compass directions (NORTH, SOUTH, etc):
 
 ```js
-// standard convention for naming seems to be CAPS for values (as they are constants) and 
-// an initial-cap for the enum itself
+// standard convention for naming seems to be CAPS for values
+// (as they are constants) and an initial-cap for the enum itself
 var Direction = new springroll.Enum(
     "NORTH", 
     "SOUTH", 
