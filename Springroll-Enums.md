@@ -13,28 +13,28 @@ A simple example might be compass directions (NORTH, SOUTH, etc):
 
 
 Enums help make code more readable and less-error prone. For instance, say you have a game where characters move along a grid using the function
- /**
-  * Move character 1 space along specified axis
-  * @param {Int} direction
-  */
- moveCharacter = function(direction)
- {
-     switch (direction)
-     {
-         case 0:
-             this.y -= 1;
-             break;
-         case 1:
-             this.y += 1;
-             break;
-         case 2:
-             this.x += 1;
-             break;
-         case 3:
-             this.x -= 1;
-             break;
-     }
- };
+    /**
+     * Move character 1 space along specified axis
+     * @param {Int} direction
+     */
+    moveCharacter = function(direction)
+    {
+        switch (direction)
+        {
+            case 0:
+                this.y -= 1;
+                break;
+            case 1:
+                this.y += 1;
+                break;
+            case 2:
+                this.x += 1;
+                break;
+            case 3:
+                this.x -= 1;
+                break;
+        }
+    };
 
 
 Every time <code>moveCharacter()</code> is invoked, it will need a value of 0-3.
@@ -42,42 +42,40 @@ Every time <code>moveCharacter()</code> is invoked, it will need a value of 0-3.
 When "Programmer-A" wrote the function, they figured an order of 0-3 = North, South, East, West made sense because North and South are both Y axis, and the East/West are X direction. 
 
 However, "Programmer-B" remembers the cardinal directions with the mnemonic devise "never eat soggy waffles" and assumes the order as 0 = North (y axis), 1 = East (x axis), and finds their character does move as expected! ''#wonky #uh-oh''
- /**
-  * Move character 1 space along specified axis
-  * @param {enum.Direction} direction
-  */
- moveCharacter = function(direction)
- {
-     switch (direction)
-     {
-         case Direction.NORTH:
-             this.y -= 1;
-             break;
-         case Direction.SOUTH:
-             this.y += 1;
-             break;
-         case Direction.EAST:
-             this.x += 1;
-             break;
-         case Direction.WEST
-             this.x -= 1;
-             break;
-     }
- }; 
- 
- // With ints, the code goes South according to Programer-A's code, 
- // but East according to Programer-B's mind/mnemonic,
- // and when Programer-C has to edit the code during bug testing,
- // they won't have any idea what direction the character is going (or even, 
- // if it IS a direction? Is 1 the amount of spaces? Is one the ID for the character in a array?)
-  moveCharacter(1);
- 
- // Using an Enum value, 
- // Both A and B programers send the character in the direction they intended,
- // and Programer-C doesn't have to guess the meaning, value, and is given the hint
- // that they could use .NORTH, .SOUTH, etc. to fix the bug. 
- moveCharacter(Direction.EAST);
+    /**
+     * Move character 1 space along specified axis
+     * @param {enum.Direction} direction
+     */
+    moveCharacter = function(direction)
+    {
+        switch (direction)
+        {
+            case Direction.NORTH:
+                this.y -= 1;
+                break;
+            case Direction.SOUTH:
+                this.y += 1;
+                break;
+            case Direction.EAST:
+                this.x += 1;
+                break;
+            case Direction.WEST
+            this.x -= 1;
+            break;
+        }
+    };    
+    // With ints, the code goes South according to Programer-A's code, 
+    // but East according to Programer-B's mind/mnemonic,
+    // and when Programer-C has to edit the code during bug testing,
+    // they won't have any idea what direction the character is going (or even, 
+    // if it IS a direction? Is 1 the amount of spaces? Is one the ID for the character in a array?)
+    moveCharacter(1);
 
+    // Using an Enum value, 
+    // Both A and B programers send the character in the direction they intended,
+    // and Programer-C doesn't have to guess the meaning, value, and is given the hint
+    // that they could use .NORTH, .SOUTH, etc. to fix the bug. 
+    moveCharacter(Direction.EAST);
 
 == Stringly Typed Savior  ==
 Enums also solve [http://blog.codinghorror.com/new-programming-jargon/ "stringly" typed variables]. 
