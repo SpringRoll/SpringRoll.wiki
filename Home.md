@@ -16,4 +16,4 @@ The framework consists of a core and a collection of optional modules. These mod
 * **[Translate Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Translate-Module)** _dist/modules/translate.js_
  
 ### Utilities
-* **[Enum](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Springroll-Enums)** _dist/modules/sound.js_
+* **[Enum](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Springroll-Enums)** _dist/core.js_
