@@ -93,47 +93,46 @@ An enum, <code>Direction.EST</code> will let you know the value is incorrect ''r
 ##Console/Debugging Advantage
 One other thing that makes enums great, is that they print out the string value when logged, so if you're trouble shooting the <code>moveCharacter</code> function...
 
- moveCharacter = function(direction)
- {
-     Debug.log('moving character '+direction); 
-     // output = "moving character NORTH", 
-     // which is much more useful than "moving character 0"!
-     switch (direction)
-     { 
-         //... 
-     
-
-
+    moveCharacter = function(direction)
+    {
+        Debug.log('moving character ' + direction);
+        // output = "moving character NORTH", 
+        // which is much more useful than "moving character 0"!
+        switch (direction)
+        {
+            //...
 
 ##A few notes on Springroll's implementation
 You can specify an initial value to increment-from like so, thus creating a 1-4 Enum for Directions:
- var Direction = new springroll.Enum(
-     {
-         "NORTH",
-         value: 1
-     }
-     "SOUTH", // value of 2
-     "EAST", // value of 3
-     "WEST"
- );
+
+    var Direction = new springroll.Enum(
+        {
+            "NORTH",
+            value: 1
+        }
+        "SOUTH", // value of 2
+        "EAST", // value of 3
+        "WEST"
+    );
 
 
 You can also enter values for every item.
 Say you wanted to accept both <code>moveCharacter(Direction.NORTH</code> _and_ <code>moveCharacter(Direction.UP</code>, you could define the Enum as: 
- var Direction = new springroll.Enum(
- {
-     "NORTH",
-     value: 1
- },
- {
-     "UP",
-     value: 1
- }
- {
-     "SOUTH",
-     value: 2
- },
- {
-     "DOWN",
-     value: 2
- });
+
+    var Direction = new springroll.Enum(
+    {
+        "NORTH",
+        value: 1
+    },
+    {
+        "UP",
+        value: 1
+    }
+    {
+        "SOUTH",
+        value: 2
+    },
+    {
+        "DOWN",
+        value: 2
+    });
