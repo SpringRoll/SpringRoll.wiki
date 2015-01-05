@@ -38,7 +38,7 @@ Enums help make code more readable and less-error prone. For instance, say you h
     };
 
 
-Every time <code>moveCharacter()</code> is invoked, it will need a value of 0-3.
+Every time `moveCharacter()` is invoked, it will need a value of 0-3.
 
 When "Programmer-A" wrote the function, they figured an order of 0-3 = North, South, East, West made sense because North and South are both Y axis, and the East/West are X direction. 
 
@@ -117,7 +117,7 @@ You can specify an initial value to increment-from like so, thus creating a 1-4 
 
 
 You can also enter values for every item.
-Say you wanted to accept both <code>moveCharacter(Direction.NORTH)</code> _and_ <code>moveCharacter(Direction.UP)</code>, you could define the Enum as: 
+Say you wanted to accept both `moveCharacter(Direction.NORTH)` _and_ `moveCharacter(Direction.UP)`, you could define the Enum as: 
 
     var Direction = new springroll.Enum(
     {
