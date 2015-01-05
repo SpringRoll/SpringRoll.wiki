@@ -2,14 +2,14 @@
 
 A simple example might be compass directions (NORTH, SOUTH, etc):
 
- // standard convention for naming seems to be CAPS for values (as they are constants) and 
- // an initial-cap for the enum itself
- var Direction = new springroll.Enum(
+   // standard convention for naming seems to be CAPS for values (as they are constants) and 
+    // an initial-cap for the enum itself
+    var Direction = new springroll.Enum(
      "NORTH", 
      "SOUTH", 
      "EAST", 
      "WEST"
- );
+    );
 
 
 Enums help make code more readable and less-error prone. For instance, say you have a game where characters move along a grid using the function
