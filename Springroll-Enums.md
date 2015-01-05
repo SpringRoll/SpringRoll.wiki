@@ -82,16 +82,16 @@ However, "Programmer-B" remembers the cardinal directions with the mnemonic "nev
 ##Stringly Typed Savior
 Enums also solve ["stringly" typed variables](http://blog.codinghorror.com/new-programming-jargon/). 
 
-The code could be written as <code>moveCharacter("east")</code> but is incredible cumbersome for many reasons, including 
+The code could be written as `moveCharacter("east")` but is incredible cumbersome for many reasons, including 
 * typos ("est")
 * case errors ("East")
 
-An enum, <code>Direction.EST</code> will let you know the value is incorrect ''right-away'', as it would when someone attempts <code>Direction.NORTH_WEST</code>!
+An enum, `Direction.EST` will let you know the value is incorrect ''right-away'', as it would when someone attempts `Direction.NORTH_WEST`!
 
 
 
 ##Console/Debugging Advantage
-One other thing that makes enums great, is that they print out the string value when logged, so if you're trouble shooting the <code>moveCharacter</code> function...
+One other thing that makes enums great, is that they print out the string value when logged, so if you're trouble shooting the `moveCharacter` function...
 
     moveCharacter = function(direction)
     {
