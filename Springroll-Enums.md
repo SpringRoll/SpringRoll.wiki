@@ -87,9 +87,9 @@ moveCharacter(Direction.EAST);
 ##Stringly Typed Savior
 Enums also solve ["stringly" typed variables](http://blog.codinghorror.com/new-programming-jargon/). 
 
-The code could be written as `moveCharacter("east")` but is incredible cumbersome for many reasons, including 
-* typos ("est")
-* case errors ("East")
+The code could be written as `moveCharacter("east")`, but that is cumbersome for many reasons, including: 
+* typos (_eg_ "est")
+* case errors (_eg_ "East")
 
 An enum, `Direction.EST` will let you know the value is incorrect ''right-away'', as it would when someone attempts `Direction.NORTH_WEST`!
 
