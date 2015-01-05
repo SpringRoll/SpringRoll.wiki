@@ -1,4 +1,4 @@
-[http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html Oracle's article on Java enums] defines an enum type as a "special data type that enables for a variable to be a set of predefined constants. The variable must be equal to one of the values that have been predefined for it."
+[Oracle's article on Java enums](http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html) defines an enum type as a "special data type that enables for a variable to be a set of predefined constants. The variable must be equal to one of the values that have been predefined for it."
 
 A simple example might be compass directions (NORTH, SOUTH, etc):
 
@@ -80,7 +80,7 @@ However, "Programmer-B" remembers the cardinal directions with the mnemonic devi
     moveCharacter(Direction.EAST);
 
 == Stringly Typed Savior  ==
-Enums also solve [http://blog.codinghorror.com/new-programming-jargon/ "stringly" typed variables]. 
+Enums also solve ["stringly" typed variables](http://blog.codinghorror.com/new-programming-jargon/). 
 
 The code could be written as <code>moveCharacter("east")</code> but is incredible cumbersome for many reasons, including 
 * typos ("est")
