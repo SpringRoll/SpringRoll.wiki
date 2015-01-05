@@ -1,6 +1,7 @@
 [http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html Oracle's article on Java enums] defines an enum type as a "special data type that enables for a variable to be a set of predefined constants. The variable must be equal to one of the values that have been predefined for it."
 
 A simple example might be compass directions (NORTH, SOUTH, etc):
+
     // standard convention for naming seems to be CAPS for values (as they are constants) and 
     // an initial-cap for the enum itself
     var Direction = new springroll.Enum(
