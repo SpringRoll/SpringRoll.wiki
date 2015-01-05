@@ -117,7 +117,7 @@ You can specify an initial value to increment-from like so, thus creating a 1-4 
 
 
 You can also enter values for every item.
-Say you wanted to accept both <code>moveCharacter(Direction.NORTH</code> _and_ <code>moveCharacter(Direction.UP</code>, you could define the Enum as: 
+Say you wanted to accept both <code>moveCharacter(Direction.NORTH)</code> _and_ <code>moveCharacter(Direction.UP)</code>, you could define the Enum as: 
 
     var Direction = new springroll.Enum(
     {
