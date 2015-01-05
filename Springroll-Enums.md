@@ -113,7 +113,7 @@ You can specify an initial value to increment-from like so, thus creating a 1-4 
 ```js
 var Direction = new springroll.Enum(
    {
-       "NORTH",
+       name: "NORTH",
        value: 1
    }
    "SOUTH", // value of 2
@@ -128,19 +128,19 @@ Say you wanted to accept both `moveCharacter(Direction.NORTH)` _and_ `moveCharac
 ```js
 var Direction = new springroll.Enum(
 {
-    "NORTH",
+    name: "NORTH",
     value: 1
 },
 {
-    "UP",
+    name:"UP",
     value: 1
 }
 {
-    "SOUTH",
+    name:"SOUTH",
     value: 2
 },
 {
-    "DOWN",
+    name:"DOWN",
     value: 2
 });
 ```
