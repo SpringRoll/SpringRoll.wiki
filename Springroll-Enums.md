@@ -13,6 +13,7 @@ A simple example might be compass directions (NORTH, SOUTH, etc):
 
 
 Enums help make code more readable and less-error prone. For instance, say you have a game where characters move along a grid using the function
+
     /**
      * Move character 1 space along specified axis
      * @param {Int} direction
@@ -42,6 +43,7 @@ Every time <code>moveCharacter()</code> is invoked, it will need a value of 0-3.
 When "Programmer-A" wrote the function, they figured an order of 0-3 = North, South, East, West made sense because North and South are both Y axis, and the East/West are X direction. 
 
 However, "Programmer-B" remembers the cardinal directions with the mnemonic devise "never eat soggy waffles" and assumes the order as 0 = North (y axis), 1 = East (x axis), and finds their character does move as expected! ''#wonky #uh-oh''
+
     /**
      * Move character 1 space along specified axis
      * @param {enum.Direction} direction
