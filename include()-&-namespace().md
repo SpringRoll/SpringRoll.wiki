@@ -55,3 +55,24 @@ window.springroll.createjs.SomeObject = SomeObject;
 // Or assigning using namespace
 namespace('springroll.createjs').SomeObject = SomeObject;
 ```
+
+##extend()
+**Arguments**
+* **childClass** _function_ The class that should be extending the older class.
+* **parentClass** _funtion|string_ Either the fully qualified class name (e.g., `"springroll.Application"`) or the reference to the class if already included. 
+
+**Returns**
+* _object_ The prototype for the new child class which extends the parent class.
+
+```js
+var ParentClass = function(){};
+var SubClass = function(){
+	ParentClass.call(this);
+};
+
+// Without the use of extend
+var p = SubClass.prototype = Object.create(ParentClass.prototype);
+
+// Inheritance using extend
+var p = extend(SubClass, ParentClass);
+```
