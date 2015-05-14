@@ -1,24 +1,21 @@
-The Sound module is a singleton and is globally available throughout your application. After initialize this object, it is accessible through `springroll.Sound.instance`. 
+The Sound module is available through the `springroll.Application`; it is accessible through `springroll.Application.prototype.sound`. 
 
 ## Setup
 
-Using the `Sound.init(options)` setup:
 ```js
-springroll.Sound.init({
-	// The path to the flashplugin.swf that
-	// comes with SoundJS, this provides the
-	// Web Audio API fallback support on
-	// browsers such as Internet Explorer
-	swfPath: 'js/vendor/soundjs/lib/',
-	ready: function() {
-		// Sound is ready to use!
-	}
-});
-```
-Or alternately, with no options `Sound.init(readyCallback)`:
-```js
-springroll.Sound.init(function(){
-	// Sound is ready to use!
+
+var app = springroll.Application();
+
+app.on('init', function()
+{
+	// Sound is ready you can start playing here
+	this.sound.play('someAlias');
+
+	// Music can be played
+	this.music = "someMusic";
+
+	// Or use the VO Player
+	this.voPlayer.play("someVO");
 });
 ```
 
@@ -52,10 +49,10 @@ The priority list of plugins for SoundJS to use. For example with the default se
 
 ## Loading Sounds
 
-Before sounds can be played, the Sound module needs know they exist. The `springroll.Sound` class has a method called `loadConfig` to add a manifest of sound definitions. See this example:
+Before sounds can be played, the Sound module needs know they exist. The `springroll.Application` class has a method called `addSounds` to add a manifest of sound definitions. See this example:
 
 ```js
-springroll.Sound.instance.loadConfig({
+app.addSounds({
 	context: "sfx",
 	path: "sounds/sfx/",
 	soundManifest: [
@@ -66,7 +63,7 @@ springroll.Sound.instance.loadConfig({
 });
 
 // Sound can now be played!
-springroll.Sound.instance.play("Crash");
+app.sound.play("Crash");
 ```
 
 **Configuration Properties**
@@ -88,20 +85,22 @@ If a sound is played via `springroll.Sound.instance.play(alias)` and the audio f
 
 ```js
 // no optional dependencies used
-springroll.Sound.instance.preloadSound("water", function() {
+app.sound.preloadSound("water", function()
+{
 	// water sound is ready to go!
 });
 ```
 
 ```js
 // uses the Tasks module
-springroll.Sound.instance.preload(["Water", "Crash", "Bang"], function(){
+app.sound.preload(["Water", "Crash", "Bang"], function()
+{
 	// The sound aliases are ready to use!
 });
 ```
 
 ```js
-// uses the Tasks module
+// Requires the Tasks module
 var tasks = [];
 tasks.push(new springroll.SoundListTask("preloading my sounds", ["Water", "Crash", "Bang"], function(){
 	// The sound aliases are ready to use!
@@ -116,7 +115,7 @@ springroll.TaskManager.process(tasks, function(){
 The `play()` method is the best way to to play a sound by alias. There are a number of additional options that are provided to control the playback of sounds.
 
 ```js
-springroll.Sound.instance.play("Crash", {
+app.sound.play("Crash", {
 	complete: function(){ 
 		// Finished playing "Crash"
 	}
