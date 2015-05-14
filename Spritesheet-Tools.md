@@ -2,12 +2,11 @@ Spritesheet or texture atlases are a good way to compress complex art, instead o
 
 ## TextureAtlas
 
-`springroll.createjs.TextureAtlas` is a class that represents a spritesheet. Creating one from an image and a config object (or an array of each) is simple.
+`springroll.easeljs.TextureAtlas` is a class that represents a spritesheet. Creating one from an image and a config object (or an array of each) is simple. This class is located in the **EaselJS Animation** module;
 
 ```js
-
 // include the class
-var TextureAtlas = include('createjs.TextureAtlas');
+var TextureAtlas = include('springroll.easeljs.TextureAtlas');
 
 //JSON data, from TexturePacker's JSON Hash format or Flash's JSON format, for example
 var myJSON;
@@ -28,14 +27,14 @@ var texture = singleAtlas.getFrame("appleTree");
 var textureList = singleAtlas.getFrames("appleEat_#", 0, 5);
 ```
 
-## BitmapMovieClips
+## BitmapMovieClip
 
-`createjs.BitmapMovieClip` is a `DisplayObject` with a similar API to `createjs.MovieClip` created from a `TextureAtlas` and a config object describing how to reassemble the movie clip.
+`springroll.easeljs.BitmapMovieClip` is a `DisplayObject` with a similar API to `createjs.MovieClip` created from a `TextureAtlas` and a config object describing how to reassemble the movie clip. This class is located in the **EaselJS Animation** module;
 
 ```js
 // Include the classes
-var TextureAtlas = include('createjs.TextureAtlas');
-var BitmapMovieClip = include('createjs.BitmapMovieClip');
+var TextureAtlas = include('springroll.easeljs.TextureAtlas');
+var BitmapMovieClip = include('springroll.easeljs.BitmapMovieClip');
 
 // Create a new texture atlas
 var atlas = new TextureAtlas(myAtlasImage, myAtlasJSON);
@@ -49,7 +48,7 @@ There's a convenient JSFL script to export all the data you need for a BitmapMov
 
 ## BitmapUtils
 
-`createjs.BitmapUtils` has additional static functions for easy use of spritesheets.
+`springroll.easeljs.BitmapUtils` has additional static functions for easy use of spritesheets. This class is located in the **EaselJS Utilities** module;
 
 `loadSpriteSheet` is a function designed to place a `DisplayObject` prototype in the global 'lib' object that is used by the code exported from Flash with Canvas documents. After a JavaScript asset file has been loaded (or without one), call this function to create or replace an entry for each sprite in the spritesheet. This allows you to combine images used in a Canvas Flash document into one spritesheet.
 
@@ -60,13 +59,14 @@ var myJSON;
 //The spritesheet image
 var myImage;
 
-createjs.BitmapUtils.loadSpriteSheet(myJSON.frames, myImage);
+var BitmapUtils = include('springroll.easeljs.BitmapUtils');
+BitmapUtils.loadSpriteSheet(myJSON.frames, myImage);
 ```
 
 `bitmapFromTexture` is similar to `loadSpriteSheet`, except that it creates a single `DisplayObject` from a `Texture` from `TextureAtlas`, instead of creating an entry in the global 'lib' dictionary.
 
 ```js
-createjs.BitmapUtils.bitmapFromTexture(myAtlas.getFrame("appleTree"));
+BitmapUtils.bitmapFromTexture(myAtlas.getFrame("appleTree"));
 ```
 
 ## Other
