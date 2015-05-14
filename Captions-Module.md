@@ -37,18 +37,21 @@ var dictionary = {
 	}]
 };
 
-// Create a next text field for your renderer
-var field = new createjs.Text("", 
-	"bold 18px Helvetica, sans-serif", 
-	"#000000"
-);
-
 // add the text field
-Application.instance.display.stage.addChild(field);
+var app = new springroll.Application({
+	// Pass in the ID of the captions
+	// HTML should contain: <div id="captionsDisplay"></div>
+	captions: "captionsDisplay"
+});
 
-// Create the captions object
-var captions = new springroll.Captions(dictionary, field);
-captions.play("Alias1");
+app.on('init', function()
+{
+	// Add the captions
+	this.captions.data = dictionary;
+
+	// Play a caption
+	this.captions.play("Alias1");
+});
 ```
 
 ## SpringRoll Studio
