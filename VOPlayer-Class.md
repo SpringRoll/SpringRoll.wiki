@@ -3,9 +3,14 @@ The VOPlayer class lives within the Sound Module and uses the [Sound Class](http
 ## Usage
 
 ```js
-var player = new springroll.VOPlayer();
-player.play('IntroLine', function(){
-	// Line is finished
+var app = new springroll.Application();
+
+app.on('init', function()
+{
+	// voPlayer is ready when the application inits
+	this.voPlayer.play('IntroLine', function(){
+		// Line is finished
+	});
 });
 ```
 
@@ -23,13 +28,12 @@ player.play('IntroLine', function(){
 In this example a sound "WouldYouLike" is played, followed by 400 milliseconds of silence, then a sound "Sandwich", then a function call, finally the sound "ForLunch";
 
 ```js
-var player = new springroll.VOPlayer();
 var startAnimation = function()
 {
 	// Show the sandwich on stage!
 };
 // Great for creating dynamic/templated audio
-player.play([
+app.voPlayer.play([
 	'WouldYouLike',
 	400, 
 	'Sandwich',
