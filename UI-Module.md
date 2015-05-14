@@ -38,7 +38,7 @@ It is recommended when designing your game to plan for the smallest aspect ratio
 Here's how to setup the UIScaler to automatically resize elements to fit a range of aspect ratios between 1.333 and 2.0.
 
 ```js
-var items = {
+var scaling = {
 	playButton : {
 		x : 10,
 		y : 10,
@@ -61,7 +61,16 @@ var scalingSize = {
 	maxWidth: 1536
 };
 
-var app = springroll.Application.instance;
-app.scaling.size = scalingSize;
-app.scaling.addItems(app.display.stage, items);
+var app = new springroll.Application();
+
+app.on('init', function()
+{
+	// Add the UI elements first
+	//this.playButton = new Button();
+	//this.closeButton = new Button();
+
+	// Create the scaling
+	this.scaling.size = scalingSize;
+	this.scaling.addItems(this, scaling);
+});
 ```
