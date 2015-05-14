@@ -3,17 +3,17 @@ The Interface module provides a standard way handling the initial sizing and res
 ## Dependencies
 
 * **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** 
-* **[CreateJS Display Module](https://github.com/SpringRoll/SpringRoll/wiki/CreateJS-Display-Module)** or **[PIXI Display Module](https://github.com/SpringRoll/SpringRoll/wiki/PIXI-Display-Module)**
+* **[EaselJS Display Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Display-Module)** or **[PIXI Display Module](https://github.com/SpringRoll/SpringRoll/wiki/PIXI-Display-Module)**
 
 ## Installing
 
-In order to use the Interface module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core.
+In order to use the UI Module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core.
 
 ```html
 <script src="bower_components/springroll/dist/core.min.js"></script>
-<script src="bower_components/springroll/dist/modules/display-createjs.min.js"></script>
-<!-- <script src="bower_components/springroll/dist/modules/display-pixi.min.js"></script> -->
-<script src="bower_components/springroll/dist/modules/interface.min.js"></script>
+<script src="bower_components/springroll/dist/modules/easeljs-display.min.js"></script>
+<!-- <script src="bower_components/springroll/dist/modules/pixi-display.min.js"></script> -->
+<script src="bower_components/springroll/dist/modules/ui.min.js"></script>
 ```
 
 ## Usage
@@ -55,12 +55,13 @@ var items = {
 };
 
 // The original designed size of the art
-var designedSize = { 
+var scalingSize = { 
 	width: 1024,
 	height: 768,
 	maxWidth: 1536
 };
 
-var stage = springroll.Application.instance.display.stage;
-var scaler = new springroll.UIScaler(stage, designedSize, items);
+var app = springroll.Application.instance;
+app.scaling.size = scalingSize;
+app.scaling.addItems(app.display.stage, items);
 ```
