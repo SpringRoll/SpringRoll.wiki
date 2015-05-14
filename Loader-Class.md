@@ -3,9 +3,15 @@ Loader is a singleton for interacting with CreateJS's [PreloadJS](https://github
 ## Usage
 
 ```js
-Loader.instance.load("assets/config.json", function(result){
-	// Result returned as a LoaderResult
-	var json = result.content; // the load contents
+var app = new springroll.Application();
+
+app.on('init', function()
+{
+	this.loader.load("assets/config.json", function(result)
+	{
+		// Result returned as a LoaderResult
+		var json = result.content; // the load contents
+	});
 });
 ```
 
@@ -37,16 +43,18 @@ The maximum number of simultaneous loads that can happen at the same time.
 The CacheManager is responsible for managing the formatting of URLs and managing the browser cache. If you are attempting to load a file outside of Loader, it would be important to call the `prepare()` method on the CacheManager.
 
 ```js
-
 var app = new springroll.Application({
 	basePath : 'http://cdn.example.com/',
 	cacheBust : true,
 });
 
-// The prepare method has two parameters, the first is the url, the second 
-// a boolean if the basePath should be applied.
-var url = Loader.instance.cacheManager.prepare("assets/example.txt", true);
-console.log(url); // returns "http://cdn.example.com/assets/example.txt?v=1230912380"
+app.on('init', function()
+{
+	// The prepare method has two parameters, the first is the url, the second 
+	// a boolean if the basePath should be applied.
+	var url = this.loader.cacheManager.prepare("assets/example.txt", true);
+	console.log(url); // returns "http://cdn.example.com/assets/example.txt?v=1230912380"
+});
 ```
 
 ## API Documentation
