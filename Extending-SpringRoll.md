@@ -19,7 +19,7 @@ Since JavaScript is not an object-oriented language, there are different styles 
 	var s = Application.prototype;
 
 	// Inherit the prototype chain from Application
-	var p = SubApp.prototype = Object.create(s);
+	var p = extend(SubApp, Application);
 
 	// Example of overriding and calling the parent class
 	p.destroy = function()
