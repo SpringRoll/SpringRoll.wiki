@@ -12,8 +12,8 @@ The framework consists of a core and a collection of optional modules. These mod
 
 * **[Sound Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Sound-Module)** _dist/modules/sound.js_
 * **[Captions Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Captions-Module)** _dist/modules/captions.js_
-* **[Interface Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Interface-Module)** _dist/modules/interface.js_
-* **[Translate Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Translate-Module)** _dist/modules/translate.js_
+* **[UI Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/UI-Module)** _dist/modules/ui.js_
+* **[Languages Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Languages-Module)** _dist/modules/languages.js_
  
 ### Utilities
 * **[Enum](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Springroll-Enums)** _dist/core.js_
