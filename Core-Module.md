@@ -10,7 +10,7 @@ The main framework module (or "core") is required for including before any other
 * Saving session data
 * Managing browser cache
 * Event dispatching functionality
-* `namespace` and `include` functions
+* [`namespace` and `include` functions](https://github.com/SpringRoll/SpringRoll/wiki/include()-&-namespace())
 
 ## Dependencies
 
@@ -21,8 +21,8 @@ The main framework module (or "core") is required for including before any other
 In order to use the Core Module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. PreloadJS will need to be included as well.
 
 ```html
-<script src="bower_components/preloadjs/lib/preloadjs.min.js"></script>
-<script src="bower_components/springroll/dist/core.min.js"></script>
+<script src="components/preloadjs/lib/preloadjs.min.js"></script>
+<script src="components/springroll/dist/core.min.js"></script>
 ```
 
 ## Classes
