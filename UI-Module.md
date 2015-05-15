@@ -10,10 +10,10 @@ The Interface module provides a standard way handling the initial sizing and res
 In order to use the UI Module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core.
 
 ```html
-<script src="bower_components/springroll/dist/core.min.js"></script>
-<script src="bower_components/springroll/dist/modules/easeljs-display.min.js"></script>
-<!-- <script src="bower_components/springroll/dist/modules/pixi-display.min.js"></script> -->
-<script src="bower_components/springroll/dist/modules/ui.min.js"></script>
+<script src="components/springroll/dist/core.min.js"></script>
+<script src="components/springroll/dist/modules/easeljs-display.min.js"></script>
+<!-- <script src="components/springroll/dist/modules/pixi-display.min.js"></script> -->
+<script src="components/springroll/dist/modules/ui.min.js"></script>
 ```
 
 ## Usage
