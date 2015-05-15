@@ -9,13 +9,6 @@
 * **[UI Module](https://github.com/SpringRoll/SpringRoll/wiki/UI-Module)**
 * **[Languages Module](https://github.com/SpringRoll/SpringRoll/wiki/Languages-Module)**
 
-# Classes
-
-* **[Application Class](https://github.com/SpringRoll/SpringRoll/wiki/Application-Class)**
-* **[Loader Class](https://github.com/SpringRoll/SpringRoll/wiki/Loader-Class)**
-* **[Sound Class](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Class)**
-* **[VOPlayer Class](https://github.com/SpringRoll/SpringRoll/wiki/VOPlayer-Class)**
-
 # Workflows 
 
 * **[Remote Debugging](https://github.com/SpringRoll/SpringRoll/wiki/Remote-Debugging)**
