@@ -9,8 +9,8 @@ The Languages Module provides assistance in managing language specific assets.
 In order to use the Languages Module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core.
 
 ```html
-<script src="bower_components/springroll/dist/core.min.js"></script>
-<script src="bower_components/springroll/dist/modules/languages.min.js"></script>
+<script src="components/springroll/dist/core.min.js"></script>
+<script src="components/springroll/dist/modules/languages.min.js"></script>
 ```
 
 ## Usage
