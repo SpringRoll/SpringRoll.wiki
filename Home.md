@@ -16,4 +16,8 @@ The framework consists of a core and a collection of optional modules. These mod
 * **[Languages Module](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Languages-Module)** _dist/modules/languages.js_
  
 ### Classes
-* **[Enum](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Enums-Class)** _dist/core.js_
+* **[Application Class](https://github.com/SpringRoll/SpringRoll/wiki/Application-Class)** _dist/core.js_
+* **[Loader Class](https://github.com/SpringRoll/SpringRoll/wiki/Loader-Class)** _dist/core.js_
+* **[Sound Class](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Class)** _dist/modules/sound.js_
+* **[VOPlayer Class](https://github.com/SpringRoll/SpringRoll/wiki/VOPlayer-Class)** _dist/modules/sound.js_
+* **[Enum Class](https://github.com/CloudKidStudio/CloudKidFramework/wiki/Enums-Class)** _dist/core.js_
