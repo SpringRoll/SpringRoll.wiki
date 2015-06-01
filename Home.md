@@ -2,9 +2,9 @@ Welcome to the Wiki for the CloudKidFramework. Here's you'll find usage examples
 
 ## Modules
 
-The framework consists of a core and a collection of optional modules. These modules provide specific functionality which you can use in your canvas application, such as adding sound or setting up localization. Any distribution files (contained in the _dist_ folder) which does not include _.min_ are the concatenated, debug versions, a.k.a. _unminified versions_. These unminified versions include full documentation as well as any debug code. **It's unwise to use the unminified versions in a production environment.**
+[![Modules diagram](https://s3.amazonaws.com/cloudkid/SpringRoll_Modules_0.3.svg)](https://s3.amazonaws.com/cloudkid/SpringRoll_Modules_0.3.svg)
 
-### Modules
+The framework consists of a core and a collection of optional modules. These modules provide specific functionality which you can use in your canvas application, such as adding sound or setting up localization. Any distribution files (contained in the _dist_ folder) which does not include _.min_ are the concatenated, debug versions, a.k.a. _unminified versions_. These unminified versions include full documentation as well as any debug code. **It's unwise to use the unminified versions in a production environment.**
 
 * **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** (required) _core_
 * **[Container](https://github.com/SpringRoll/SpringRoll/wiki/Container)** _container_
