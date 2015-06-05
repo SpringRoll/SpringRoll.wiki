@@ -34,7 +34,7 @@ var config = {
 app.on('init', function()
 {
 	// Create the Language object
-	this.setConfig(config);
+	this.languages.setConfig(config);
 
 	// Set the language, if desired (already set to the browser preferences)
 	this.languages.setLanguage("es");
