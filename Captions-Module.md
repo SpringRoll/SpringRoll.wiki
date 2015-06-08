@@ -6,11 +6,19 @@ The Captions module provides a standard way for playing back captions within you
 
 ## Installing
 
-In order to use the Captions module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core.
+In order to use the Captions module, make sure to include the module's JavaScript file within your **springroll.json** project file under libraries and librariesDebug.
 
-```html
-<script src="components/springroll/dist/core.min.js"></script>
-<script src="components/springroll/dist/modules/captions.min.js"></script>
+```json
+"libraries": [
+	"components/springroll/dist/core.min.js",
+	"components/springroll/dist/modules/captions.min.js",
+	"components/springroll/dist/modules/captions.min.css"
+],
+"librariesDebug": [
+	"components/springroll/dist/core.js",
+	"components/springroll/dist/modules/captions.js",
+	"components/springroll/dist/modules/captions.css"
+]
 ```
 
 ## Usage
