@@ -21,6 +21,7 @@ In order to use the States module, make sure to include the module's JavaScript 
 	"components/springroll/dist/modules/states.js"
 ]
 ```
+<hr>
 
 ## Application Plugin
 
@@ -42,6 +43,8 @@ The State module options, properties and events that are added to the Applicatio
 ### Events
 
 * **stateAdded** The event that's fire when a new state has been added to the StateManager. Two parameters: `id` (`String`) and `state` (`springroll.BaseState`)
+
+<hr>
 
 ## Usage
 
