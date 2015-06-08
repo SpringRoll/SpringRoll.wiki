@@ -3,7 +3,7 @@ The States module provides a solution for managing the loading and choreography 
 ## Dependencies
 
 * **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** _core_
-* (optional) **[EaselJS Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)**  _easeljs-animation_ or **[PIXI Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/PIXI-Animation-Module)** _pixi-animation_
+* **[EaselJS Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)**  _easeljs-animation_ or **[PIXI Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/PIXI-Animation-Module)** _pixi-animation_
 
 ## Installing
 
