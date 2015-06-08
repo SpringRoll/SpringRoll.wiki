@@ -18,14 +18,26 @@ The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://
 
 ## Installing
 
-In order to use the Sound module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. The module needs to be included _after_ the core. Also, SoundJS and SoundJS's FlashPlugin (if your game plans on providing a Flash fallback **strongly recommended**) will need to be included as well.
+In order to use the Sound module, make sure to include the module's JavaScript file within the **springroll.json** file within your project. The module needs to be included _after_ the core. Also, SoundJS and SoundJS's FlashPlugin (if your game plans on providing a Flash fallback **strongly recommended**) will need to be included as well.
 
-```html
-<script src="components/preloadjs/lib/preloadjs.min.js"></script>
-<script src="components/soundjs/lib/soundjs.min.js"></script>
-<script src="components/soundjs/lib/flashplugin.min.js"></script>
-<script src="components/springroll/dist/core.min.js"></script>
-<script src="components/springroll/dist/modules/sound.min.js"></script>
+```json
+"libraries": [
+	"components/preloadjs/lib/preloadjs.min.js",
+	"components/soundjs/lib/soundjs.min.js",
+	"components/soundjs/lib/flashaudioplugin.min.js",
+	"components/springroll/dist/core.min.js",
+	"components/springroll/dist/modules/sound.min.js"
+],
+"librariesDebug": [
+	"components/preloadjs/lib/preloadjs.min.js",
+	"components/soundjs/lib/soundjs.min.js",
+	"components/soundjs/lib/flashaudioplugin.combined.js",
+	"components/springroll/dist/core.js",
+	"components/springroll/dist/modules/sound.js"
+],
+"librariesCopy": {
+	"components/soundjs/lib/FlashAudioPlugin.swf": "deploy/assets/swfs/"
+}
 ```
 
 ## Classes
