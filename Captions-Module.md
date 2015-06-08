@@ -20,7 +20,7 @@ In order to use the Captions module, make sure to include the module's JavaScrip
 	"components/springroll/dist/modules/captions.css"
 ]
 ```
-
+<hr>
 ## Application Plugin
 
 The Captions module options and properties that are added to the Application.
@@ -33,6 +33,8 @@ The Captions module options and properties that are added to the Application.
 ### Properties
 
 * **captions** (`springroll.Captions`) The reference to main Captions object.
+
+<hr>
 
 ## Usage
 
