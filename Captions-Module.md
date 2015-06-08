@@ -21,6 +21,19 @@ In order to use the Captions module, make sure to include the module's JavaScrip
 ]
 ```
 
+## Application Plugin
+
+The Captions module options and properties that are added to the Application.
+
+### Options
+
+* **options.captions** (`String`, `DOMElement`, `createjs.Text`, `PIXI.Text` or `PIXI.BitmapText`) The output where to display the captions. Default is `"captions"` which is the ID of a DOM element.
+* **options.captionsPath** (`String`) The path to the captions dictionary which is preloaded before the application initializes.
+
+### Properties
+
+* **captions** (`springroll.Captions`) The reference to main Captions object.
+
 ## Usage
 
 Creating a caption is pretty straightforward. Captions will work with both CreateJS and PIXI Text fields as well as DOM Elements.
