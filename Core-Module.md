@@ -18,11 +18,17 @@ The main framework module (or "core") is required for including before any other
 
 ## Installing
 
-In order to use the Core Module, make sure to include the module's JavaScript file within the `<head>` tag of your HTML file. PreloadJS will need to be included as well.
+In order to use the Core module, make sure to include the module's JavaScript file within your **springroll.json** project file under libraries and librariesDebug.
 
-```html
-<script src="components/preloadjs/lib/preloadjs.min.js"></script>
-<script src="components/springroll/dist/core.min.js"></script>
+```json
+"libraries": [
+	"components/preloadjs/lib/preloadjs.min.js",
+	"components/springroll/dist/core.min.js"
+],
+"librariesDebug": [
+	"components/preloadjs/lib/preloadjs.min.js",
+	"components/springroll/dist/core.js"
+]
 ```
 
 ## Classes
