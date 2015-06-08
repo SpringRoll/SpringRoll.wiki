@@ -148,7 +148,8 @@ The easiest way to create a state is to extend the BaseState. The BaseState has 
 #### State Methods
 
 * **loadingStart()** This method instructs the StateManager that we're about to asynchronously load assets (like images or sounds). It will stop continuing the transition animation until `loadingDone` has been called.
-* **loadingDone()** This method instructs the StateManager that we're done doing asynchronous loading of assets and will continue transitioning in the state. 
+* **loadingDone(delay=0)** This method instructs the StateManager that we're done doing asynchronous loading of assets and will continue transitioning in the state. 
+ * **delay** (`int`) _optional_ Frames to delay the load completion to allow the framerate to stabilize.
 
 #### Overridable State Methods
 
