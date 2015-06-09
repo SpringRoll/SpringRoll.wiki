@@ -42,7 +42,7 @@ The State module options, properties and events that are added to the Applicatio
 
 ### Events
 
-* **stateAdded** The event that's fire when a new state has been added to the StateManager. Two parameters: `id` (`String`) and `state` (`springroll.BaseState`)
+* **stateAdded** The event that's fire when a new state has been added to the StateManager. Two parameters: `id` (`String`) and `state` (`springroll.State`)
 
 <hr>
 
@@ -50,9 +50,9 @@ The State module options, properties and events that are added to the Applicatio
 
 ### Transition
 
-A transition is used to visual transition in and out of states. A transition is a `createjs.MovieClip` or `PIXI.Spine` animation that plays on-top of all of the states. The transition must have several frame labels to work with the Animator and StateManager. These are: `"onTransitionIn"`, `"onTransitionIn_stop"`, `"onTransitionOut"`, `"onTransitionOut_stop"`. Also the optional `"transitionLoop"` and `"transitionLoop_loop"` which define a region to loop while a state is preloading. 
+A transition is used to visual transition in and out of states. A transition is a `createjs.MovieClip` or `PIXI.Spine` animation that plays on-top of all of the states. The transition must have several frame labels to work with the Animator and StateManager. These are: `"onTransitionIn"`, `"onTransitionIn_stop"`, `"onTransitionOut"`, `"onTransitionOut_stop"`. Also the optional `"onTransitionLoading"` and `"onTransitionLoading_loop"` which define a region to loop while a state is preloading. 
 
-### Create States
+### States
 
 For any game which contains two or more screens, the State modules creates an easy way to switch between states. Here's an example of a game we're building that contains the following states:
 
@@ -61,12 +61,12 @@ For any game which contains two or more screens, the State modules creates an ea
 * **Game State** - the actual gameplay
 * **Result State** - the resulting animation or pay-off screen for the game
 
-Each state is made up of two parts: the _state_ (which contains all the logic, event listeners, etc) and the _panel_ (which contains all the display elements). The _state_ should extend `springroll.BaseState` and the panel should be either a `createjs.Container` or `PIXI.DisplayObjectContainer`.
+Each state is made up of two parts: the _state_ (which contains all the logic, event listeners, etc) and the _panel_ (which contains all the display elements). The _state_ should extend `springroll.State` and the panel should be either a `createjs.Container` or `PIXI.DisplayObjectContainer`.
 
 ```js
-
 var Application = include('springroll.Application');
 var Transition = include('lib.Transition'); // the EaselJS movieclip
+var Container = include('createjs.Container'); // to create panels
 
 var app = new Application({
 	state: 'title', // the first state to load
@@ -77,48 +77,45 @@ app.once('init', function()
 {
 	// Setup the states, the key is the alias for the state
 	this.states = {
-		title: new TitleState({
+		title: new State(new Container(), {
 			next: 'intro'
 		}),
-		intro: new IntroState({
+		intro: new State(new Container(), {
 			next: 'game',
 			previous: 'title'
 		}),
-		game: new GameState({
+		game: new State(new Container(), {
 			next: 'intro',
 			previous: 'title'
 		}),
-		result: new ResultState({
+		result: new State(new Container(), {
 			next: 'game',
 			previous: 'game'
 		})
 	};
 });
-
 ```
 
-### Extending `springroll.BaseState`
+### Extending `springroll.State`
 
-The easiest way to create a state is to extend the BaseState. The BaseState has many convenient methods for changing state of the game and managing loading. Here's en example of how to create a custom `TitleState`:
+The State has many convenient methods for changing state of the game and managing loading. Here's en example of how to create a custom `TitleState` by extending the base `State` class.
 
 ```js
 (function(){
 	
 	// Include the parent class
-	var BaseState = include('springroll.BaseState');
+	var State = include('springroll.State');
 	var Container = include('createjs.Container');
 
 	// Create a new state for the title section of the game
-	var TitleState = function(options)
+	var TitleState = function(panel, options)
 	{
-		// constructor arguments for BaseState are (panel, options)
-		// where panel is the display object container
-		BaseState.call(this, new Container(), options);
+		State.call(this, panel, options);
 	};
 
-	// Inherit the prototype chain from BaseState
+	// Inherit the prototype chain from State
 	// the "p" var is the reference to the TitleState prototype
-	var p = extend(TitleState, BaseState);
+	var p = extend(TitleState, State);
 
 	// These methods can be set for transition choreography
 	p.enter = function(){};
@@ -150,6 +147,8 @@ The easiest way to create a state is to extend the BaseState. The BaseState has 
 * **loadingStart()** This method instructs the StateManager that we're about to asynchronously load assets (like images or sounds). It will stop continuing the transition animation until `loadingDone` has been called.
 * **loadingDone(delay=0)** This method instructs the StateManager that we're done doing asynchronous loading of assets and will continue transitioning in the state. 
  * **delay** (`int`) _optional_ Frames to delay the load completion to allow the framerate to stabilize.
+* **nextState()** Goto the next state if the constructor `options.next` is set.
+* **previousState()** Goto the previous state if the constructor `options.previous` is set.
 
 #### Overridable State Methods
 
