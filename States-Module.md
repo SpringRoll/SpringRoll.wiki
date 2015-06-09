@@ -29,20 +29,25 @@ The State module options, properties and events that are added to the Applicatio
 
 ### Options
 
-* **options.state** (`String`) _optional_ The first state the manager should go to when initializing the application. This can be manually set later using `app.manager.state` property.
-* **options.transition** (`createjs.MovieClip`, `springroll.easeljs.BitmapMovieClip`, `PIXI.Spine`) _optional_ - The reference to the transition animation. This can be set manually later using the `app.transition` property.
-* **options.transitionSounds.in** (`String`) _optional_ The sound alias to play during transitioning in
-* **options.transitionSounds.out** (`String`) _optional_ The sound alias to play during the transitioning out.
+**options.state** (`String`) _optional_ The first state the manager should go to when initializing the application. This can be manually set later using `app.manager.state` property.
+
+**options.transition** (`createjs.MovieClip`, `springroll.easeljs.BitmapMovieClip`, `PIXI.Spine`) _optional_ - The reference to the transition animation. This can be set manually later using the `app.transition` property.
+
+**options.transitionSounds.in** (`String`) _optional_ The sound alias to play during transitioning in
+
+**options.transitionSounds.out** (`String`) _optional_ The sound alias to play during the transitioning out.
 
 ### Properties
 
-* **manager** (`springroll.StateManager`) The reference to main state manager. 
-* **transition** (`createjs.MovieClip`, `springroll.easeljs.BitmapMovieClip`, `PIXI.Spine`) The reference to the transition animation (same as options.transition). The difference is that transition can be set _after_ the application has been constructed incase any images or extra assets are needed before displaying. The transition setting needs to happen _before_ states are set. 
-* **states** (`Object`) _setterOnly_ Set the states dictionary for the current application
+**manager** (`springroll.StateManager`) The reference to main state manager. 
+
+**transition** (`createjs.MovieClip`, `springroll.easeljs.BitmapMovieClip`, `PIXI.Spine`) The reference to the transition animation (same as options.transition). The difference is that transition can be set _after_ the application has been constructed incase any images or extra assets are needed before displaying. The transition setting needs to happen _before_ states are set. 
+
+**states** (`Object`) _setterOnly_ Set the states dictionary for the current application
 
 ### Events
 
-* **stateAdded** The event that's fire when a new state has been added to the StateManager. Two parameters: `id` (`String`) and `state` (`springroll.State`)
+**stateAdded** The event that's fire when a new state has been added to the StateManager. Two parameters: `id` (`String`) and `state` (`springroll.State`)
 
 <hr>
 
@@ -132,31 +137,38 @@ The State has many convenient methods for changing state of the game and managin
 
 #### State Constructor Options
 
-* **panel** `createjs.Container` or `PIXI.DisplayObjectContainer` to use to display the visual elements of the current state.
-* **options** (optional) The object properties to use for the state
+**panel** `createjs.Container` or `PIXI.DisplayObjectContainer` to use to display the visual elements of the current state.
+
+**options** (optional) The object properties to use for the state
  * **options.next** The `String` of the state alias which represents the next state to goto
- * **options.previous** The `String` of the state alias which represents the previous (or "back") state to goto
+ * **options.previous** The `String` of the state alias which represents the previous (or "back") state 
+ * **options.delayLoad=0** The `int` number of frames to wait before loading, this can be useful to set if the construction of many display objects kills performance upon entering.
 
 #### State Properties
 
-* **manager** The reference instance to the `springroll.StateManager` which controls the state. 
-* **panel** The reference to the instance of the display object container for the state.
+**manager** The reference instance to the `springroll.StateManager` which controls the state. 
+
+**panel** The reference to the instance of the display object container for the state.
 
 #### State Methods
 
-* **loadingStart()** This method instructs the StateManager that we're about to asynchronously load assets (like images or sounds). It will stop continuing the transition animation until `loadingDone` has been called.
-* **loadingDone(delay=0)** This method instructs the StateManager that we're done doing asynchronous loading of assets and will continue transitioning in the state. 
+**loadingStart()** This method instructs the StateManager that we're about to asynchronously load assets (like images or sounds). It will stop continuing the transition animation until `loadingDone` has been called.
+
+**loadingDone(delay=0)** This method instructs the StateManager that we're done doing asynchronous loading of assets and will continue transitioning in the state. 
  * **delay** (`int`) _optional_ Frames to delay the load completion to allow the framerate to stabilize.
-* **nextState()** Goto the next state if the constructor `options.next` is set.
-* **previousState()** Goto the previous state if the constructor `options.previous` is set.
+
+**nextState()** Goto the next state if the constructor `options.next` is set.
+**previousState()** Goto the previous state if the constructor `options.previous` is set.
 
 #### Overridable State Methods
 
-* **enter()** This method is called when the transition _starts_ transitioning into the state. At this point the transition is _completely_ covering the panel. This is a good place to start the preloading of assets (see `loadingStart` and `loadingDone`).
-* **enterDone()** This method is called when the transition is finished revealing the panel. This is a good place to start playback of any visual or audio events, such as voiceover, a tutorial or cutscene.
-* **exitStart()** This method is called when the transition _begins_ transitioning out of the state. This is a good place to stop all animations, sound effects or anything else that might hinder the performance of the transition.
-* **exit()** This method is called when the transition _finishes_ transitioning out of the state. At this point the panel is completely covered. This is a good place to remove any references, clean-up the display, remove children and unload any assets. 
+**enter()** This method is called when the transition _starts_ transitioning into the state. At this point the transition is _completely_ covering the panel. This is a good place to start the preloading of assets (see `loadingStart` and `loadingDone`).
 
+**enterDone()** This method is called when the transition is finished revealing the panel. This is a good place to start playback of any visual or audio events, such as voiceover, a tutorial or cutscene.
+
+**exitStart()** This method is called when the transition _begins_ transitioning out of the state. This is a good place to stop all animations, sound effects or anything else that might hinder the performance of the transition.
+
+**exit()** This method is called when the transition _finishes_ transitioning out of the state. At this point the panel is completely covered. This is a good place to remove any references, clean-up the display, remove children and unload any assets. 
 
 ## API Documentation
 
