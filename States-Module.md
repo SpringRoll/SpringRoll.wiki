@@ -37,6 +37,8 @@ The State module options, properties and events that are added to the Applicatio
 
 **options.transitionSounds.out** (`String`) _optional_ The sound alias to play during the transitioning out.
 
+**options.transitionSounds.loading** (`String`) _optional_ The sound alias to play during the transitioning loading. An `"onTransitionLoading"` event must be available on the transition in order to play this loading sound.
+
 ### Properties
 
 **manager** (`springroll.StateManager`) The reference to main state manager. 
