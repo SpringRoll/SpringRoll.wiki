@@ -8,7 +8,7 @@ var app = springroll.Application({
 	// options go here, like swfPath, types, etc
 });
 
-app.on('init', function()
+app.once('init', function()
 {
 	// Configure the sounds that can be played
 	this.sound.addContext({
