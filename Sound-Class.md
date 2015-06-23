@@ -2,8 +2,11 @@ The Sound module is available through the `springroll.Application`'s `sound` pro
 
 ## Setup
 
-```js
+### Manual Context
 
+Manually setup a context and sound manifest using `addContext()`. No other dependencies are required.
+
+```js
 var app = springroll.Application({
 	// options go here, like swfPath, types, etc
 });
@@ -32,7 +35,41 @@ app.once('init', function()
 	this.voPlayer.play("someVO");
 });
 ```
+### Automatic Context
 
+Contents of **assets/config/config.json**. Requires the **tasks** module in order to automatically setup the sound contexts. Support for automatic context loading for `sounds.sfx`, `sounds.vo` and `sounds.music`. Below is setup for `sounds.sfx` only.
+
+```json
+{
+	"sounds": {
+		"sfx": {
+			"context": "sfx",
+			"path": "assets/sounds/sfx/",
+			"sounds": [
+				"someAlias" 
+			] 
+		}
+	}
+}
+```
+
+```js
+var app = springroll.Application({
+	configPath: "assets/config/config.json"
+});
+
+app.once('init', function()
+{
+	// Sound are already setup
+	this.sound.play('someAlias');
+
+	// Music can be played
+	this.music = "someMusic";
+
+	// Or use the VO Player
+	this.voPlayer.play("someVO");
+});
+```
 ### options.swfPath
 
 * Type: string
