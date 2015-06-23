@@ -10,7 +10,19 @@ var app = springroll.Application({
 
 app.on('init', function()
 {
+	// Configure the sounds that can be played
+	this.sound.addContext({
+		context: "sfx",
+		path: "assets/sounds/sfx/",
+		sounds: [
+			// will add "assets/sounds/sfx/someAlias.mp3" (or .ogg)
+			"someAlias" 
+		] 
+	});
+
 	// Sound is ready you can start playing here
+	// sound will download the start playing when it's available
+	// to preload the sound use this.sound.preload or this.sound.preloadSound
 	this.sound.play('someAlias');
 
 	// Music can be played
