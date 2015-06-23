@@ -1,10 +1,12 @@
-The Sound module is available through the `springroll.Application`; it is accessible through `springroll.Application.prototype.sound`. 
+The Sound module is available through the `springroll.Application`'s `sound` property. This is an instance of `springroll.Sound`. All of the loading and playing is managed by the Sound class.
 
 ## Setup
 
 ```js
 
-var app = springroll.Application();
+var app = springroll.Application({
+	swfPath: 'assets/swfs'
+});
 
 app.on('init', function()
 {
@@ -52,10 +54,10 @@ The priority list of plugins for SoundJS to use. For example with the default se
 Before sounds can be played, the Sound module needs know they exist. The `springroll.Application` class has a method called `addSounds` to add a manifest of sound definitions. See this example:
 
 ```js
-app.addSounds({
+app.sound.addContext({
 	context: "sfx",
 	path: "sounds/sfx/",
-	soundManifest: [
+	sounds: [
 		{id: "Water", src:"water-sound", volume:0.5},
 		{id: "Crash", src:"crash-sound"},
 		"Bang" // equivalent to {id: "Bang", src:"Bang", volume:1, loop:false}
