@@ -61,9 +61,9 @@ The callback function when the Sound class has been fully initialized.
 
 The priority list of plugins for SoundJS to use. For example with the default settings, the browser will attempt to use the WebAudioPlugin if it is support. If it is not supported, the browser will fallback to using FlashPlugin. 
 
-## Loading Sounds
+## Configuring Sounds
 
-Before sounds can be played, the Sound module needs know they exist. The `springroll.Application` class has a method called `addSounds` to add a manifest of sound definitions. See this example:
+Before sounds can be played, the Sound module needs know they exist. The sound property has a method called `addContext` to add a manifest of sound definitions. See this example:
 
 ```js
 app.sound.addContext({
