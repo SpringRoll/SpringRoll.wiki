@@ -2,10 +2,10 @@ The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://
 
 ## Features
 
-* Singleton (`cloudkid.Sound.instance`) to manage all sound output
+* Singleton (`springroll.Sound.instance`) to manage all sound output
 * Provides sound-grouping, a.k.a. sound "contexts", for muting and pausing groups of sounds
 * Easily configurable, but with defaults for WebAudio with Flash fallback
-* Voice-over player (`cloudkid.VOPlayer`) for playing a list of sounds
+* Voice-over player (`springroll.VOPlayer`) for playing a list of sounds
 * `VOPlayer` supports playing captions, if available ([Captions Module](https://github.com/SpringRoll/SpringRoll/wiki/Captions-Module) is required)
 
 ## Dependencies
