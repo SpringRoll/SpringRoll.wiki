@@ -5,7 +5,7 @@ The Sound module is available through the `springroll.Application`'s `sound` pro
 ```js
 
 var app = springroll.Application({
-	swfPath: 'assets/swfs'
+	// options go here, like swfPath, types, etc
 });
 
 app.on('init', function()
