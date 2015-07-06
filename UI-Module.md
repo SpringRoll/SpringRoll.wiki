@@ -102,3 +102,7 @@ app.on('init', function()
 	this.scaling.addBackground(this.background);
 });
 ```
+
+## Documentation
+
+See [docs](http://springroll.github.io/SpringRoll/classes/springroll.ScaleManager.html) for the **ScaleManager**.
