@@ -1,4 +1,4 @@
-The Interface module provides a standard way handling the initial sizing and resize of your Application. The module allows for creating responsive and scalable game interfaces and consists of mainly one class: **UIScaler**. 
+The Interface module provides a standard way handling the initial sizing and resize of your Application. The module allows for creating responsive and scalable game interfaces and consists of mainly one class: **ScaleManager**. 
 
 ## Dependencies
 
@@ -44,6 +44,12 @@ It is recommended when designing your game to plan for the smallest aspect ratio
 Here's how to setup the UIScaler to automatically resize elements to fit a range of aspect ratios between 1.333 and 2.0.
 
 ```js
+// The properties of this object correspond to the names
+// of properties on the class. For instance, this scaling
+// will position the playButton at [10, 10] and align
+// it to the top left of the screen with a minimum scale
+// of 60% the original size and a maximum scale of 120%
+// this configuration can also be externalized in a config.json
 var scaling = {
 	playButton : {
 		x : 10,
@@ -60,23 +66,39 @@ var scaling = {
 	}
 };
 
-// The original designed size of the art
-var scalingSize = { 
-	width: 1024,
-	height: 768,
-	maxWidth: 1536
-};
-
 var app = new springroll.Application();
 
 app.on('init', function()
 {
-	// Add the UI elements first
-	//this.playButton = new Button();
-	//this.closeButton = new Button();
+	// Add the UI elements first, notice the names
+	// "playButton" and "closeButton" match the same
+	// names as the scaling objects properties
+	this.playButton = new Button();
+	this.closeButton = new Button();
 
-	// Create the scaling
-	this.scaling.size = scalingSize;
+	// Create the background
+	this.background = new Bitmap();
+
+	// Add the items to the stage
+	this.display.stage.addChild(
+		this.background, 
+		this.playButton, 
+		this.closeButton
+	);
+
+	// The scaling size needs to be defined
+	// before adding any elements to the stage
+	this.scaling.size = { 
+		width: 1024,
+		height: 768,
+		maxWidth: 1536
+	};
+
+	// Add the scaling/position of items to this object
 	this.scaling.addItems(this, scaling);
+
+	// Add the background, will make background bitmap
+	// fullscreen to cover as much of the stage as possible
+	this.scaling.addBackground(this.background);
 });
 ```
