@@ -43,6 +43,8 @@ It is recommended when designing your game to plan for the smallest aspect ratio
 
 Here's how to setup the UIScaler to automatically resize elements to fit a range of aspect ratios between 1.333 and 2.0.
 
+## Manual Setup
+
 ```js
 // The properties of this object correspond to the names
 // of properties on the class. For instance, this scaling
@@ -103,6 +105,61 @@ app.on('init', function()
 });
 ```
 
+## Automatic Setup
+
+The scaling size and scaling properties can be externalized into the **config.json**. When this is loaded the scaling is applied immediately _after_ the `init` event on Application.
+
+**assets/config/config.json** contents:
+```json
+{
+	"scaling" : {
+		"playButton" : {
+			"x" : 10,
+			"y" : 10,
+			"align": "top-left",
+			"minScale": 0.6,
+			"maxScale": 1.2 
+		},
+		"closeButton" : {
+			"x" : 660,
+			"y" : 10,
+			"align": "top-right",
+			"titleSafe": true
+		}
+	},
+	"scalingSize" : { 
+		"width": 1024,
+		"height": 768,
+		"maxWidth": 1536
+	}
+}
+```
+
+```js
+var app = new springroll.Application({
+	// Specify the configuration to load
+	configPath: "assets/config/config.json"
+});
+app.on('init', function()
+{
+	// Create the UI elements
+	this.playButton = new Button();
+	this.closeButton = new Button();
+	this.background = new Bitmap();
+
+	// Add the items to the stage
+	this.display.stage.addChild(
+		this.background, 
+		this.playButton, 
+		this.closeButton
+	);
+
+	// Background must still be added manually
+	// all other elements will be scaled right after
+	// this init function
+	this.scaling.addBackground(this.background);
+});
+```
 ## Documentation
 
 See [docs](http://springroll.github.io/SpringRoll/classes/springroll.ScaleManager.html) for the **ScaleManager**.
