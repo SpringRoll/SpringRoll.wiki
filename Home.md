@@ -17,7 +17,6 @@ The framework consists of a core and a collection of optional modules. These mod
 * **[EaselJS Learning Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Learning-Module)** _easeljs-learning_
 * **[EaselJS States Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-States-Module)** _easeljs-states_
 * **[EaselJS UI Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-UI-Module)** _easeljs-ui_
-* **[EaselJS Utilities Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Utilities-Module)** _easeljs-utils_
 * **[Hints Module](https://github.com/SpringRoll/SpringRoll/wiki/Hints-Module)** _easeljs-hints_
 * **[Languages Module](https://github.com/SpringRoll/SpringRoll/wiki/Languages-Module)** _languages_
 * **[Learning Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Module)** _learning_
@@ -28,7 +27,6 @@ The framework consists of a core and a collection of optional modules. These mod
 * **[Pixi.js UI Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-UI-Module)** _pixi-ui_
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)** _sound_
 * **[States Module](https://github.com/SpringRoll/SpringRoll/wiki/States-Module)** _states_
-* **[Tasks Module](https://github.com/SpringRoll/SpringRoll/wiki/Tasks-Module)** _tasks_
 * **[UI Module](https://github.com/SpringRoll/SpringRoll/wiki/UI-Module)** _ui_
  
 ### Classes
