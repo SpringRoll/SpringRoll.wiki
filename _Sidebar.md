@@ -11,7 +11,6 @@
 * **[EaselJS Learning Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Learning-Module)** 
 * **[EaselJS States Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-States-Module)** 
 * **[EaselJS UI Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-UI-Module)**
-* **[EaselJS Utilities Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Utilities-Module)** 
 * **[Hints Module](https://github.com/SpringRoll/SpringRoll/wiki/Hints-Module)**
 * **[Languages Module](https://github.com/SpringRoll/SpringRoll/wiki/Languages-Module)**
 * **[Learning Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Module)**
@@ -22,7 +21,6 @@
 * **[Pixi.js UI Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-UI-Module)**
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)**
 * **[States Module](https://github.com/SpringRoll/SpringRoll/wiki/States-Module)**
-* **[Tasks Module](https://github.com/SpringRoll/SpringRoll/wiki/Tasks-Module)**
 * **[UI Module](https://github.com/SpringRoll/SpringRoll/wiki/UI-Module)**
 
 # Workflows 
