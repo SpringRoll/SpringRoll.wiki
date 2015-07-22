@@ -76,3 +76,17 @@ var p = SubClass.prototype = Object.create(ParentClass.prototype);
 // Inheritance using extend
 var p = extend(SubClass, ParentClass);
 ```
+
+##mixin()
+
+**Arguments**
+* **instance** _Object_ The class that should be extending the older class.
+* **mixinClass** _funtion|string_ Either the fully qualified class name (e.g., `"springroll.Application"`) or the reference to the class if already included. 
+
+**Returns**
+* _object_ The original instance object.
+
+```js
+var instance = new Character();
+mixin(instance, 'springroll.EventDispatcher');
+```
