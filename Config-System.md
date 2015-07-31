@@ -1,4 +1,4 @@
-SpringRoll projects using the standard build tasks in **[grunt-springroll](https://github.com/SpringRoll/grunt-springroll)** have a configuration system that is built-in which is utilized by Application and several modules. For instance, the SpringRoll modules Sound, Learning, and Languages can take advantage of this system for reading externalized data and providing module initial configuration. The configuration system also provides a useful, scalable way to store Application constants, level data and other static game information.  Generally, it's good practice to move magic numbers, constants, strings and other read-only information to the config system.
+SpringRoll projects using the standard build tasks in **[grunt-springroll](https://github.com/SpringRoll/grunt-springroll)** have a configuration system that is built-in which is utilized by Application and several modules. For instance, the SpringRoll modules [Sound](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module), [Learning](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Module), and [UI](https://github.com/SpringRoll/SpringRoll/wiki/UI-Module) can take advantage of this system for reading externalized data and providing module initial configuration. The configuration system also provides a useful, scalable way to store Application constants, level data and other static game information.  Generally, it's good practice to move magic numbers, constants, strings and other read-only information to the config system.
 
 ## Setup
 
@@ -80,7 +80,7 @@ These source files get combined into the following contents. All comments are re
 }
 ```
 
-### Application Setup
+### Application Usage
 
 ```js
 // Setup the configPath to auto-load
@@ -126,6 +126,8 @@ Here's an example of creating the
 }
 ```
 
+### Application Usage
+
 When the `sounds` config property is available the Sound Module will automatically setup the sounds and these sounds can be played as soon as your application starts. 
 
 ```js
@@ -142,6 +144,50 @@ app.once('init', function()
 ```
 
 For more information about using sounds, see the [Sound Class](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Class) page.
+
+## UI Config
+
+The config system can be used by the [UI Module](https://github.com/SpringRoll/SpringRoll/wiki/UI-Module) to create the configuration for the [ScaleManager](http://springroll.github.io/SpringRoll/classes/springroll.ScaleManager.html). This is used to provide some information about the designed size of the application and an understand of how to responsively handle the elements. 
+
+### Source JSON
+
+**src/config/scalingSize.json**
+
+```js
+{
+	"width": 900, // designed width when game is 100% scale, aka title-safe size
+	"height": 480, // designed height when game is 100% scale, aka title-safe size
+	"maxWidth": 1200, // optional: max width for larger aspect ratios
+	"maxHeight": 600, // optional: max height for larger aspect ratios
+}
+```
+
+**src/config/scaling.json**
+
+```js
+{
+	// make sure transition is aligned
+	"transition": "center"
+}
+```
+
+### Application Usage
+
+```js
+var app = new Application({
+	configPath: "assets/config/config.json"
+});
+
+// Use the sounds
+app.once('init', function()
+{
+	this.transition = new lib.Transition(); // EaselJS movieclip
+	this.display.stage.addChild(this.transition);
+	// this.transition automatically is responsively scaled
+	// based on the config.scaling.transition settings
+	// and the config.scalingSize settings
+});
+```
 
 ## Learning Config 
 
