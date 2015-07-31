@@ -158,7 +158,7 @@ The config system can be used by the [UI Module](https://github.com/SpringRoll/S
 	"width": 900, // designed width when game is 100% scale, aka title-safe size
 	"height": 480, // designed height when game is 100% scale, aka title-safe size
 	"maxWidth": 1200, // optional: max width for larger aspect ratios
-	"maxHeight": 600, // optional: max height for larger aspect ratios
+	"maxHeight": 600, // optional: max height for smaller aspect ratios
 }
 ```
 
