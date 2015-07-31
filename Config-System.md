@@ -227,6 +227,8 @@ The config system can be used by the [Learning Module](https://github.com/Spring
 }
 ```
 
+See the full list of [default event codes](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Module#default-event-codes)(no entry is needed in `specDictionary`.
+
 ### Application Usage
 
 ```js
