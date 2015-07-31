@@ -227,6 +227,8 @@ The config system can be used by the [Learning Module](https://github.com/Spring
 }
 ```
 
+### Application Usage
+
 ```js
 var app = new Application({
 	configPath: "assets/config/config.json"
