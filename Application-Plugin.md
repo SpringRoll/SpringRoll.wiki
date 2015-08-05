@@ -26,6 +26,8 @@ SpringRoll support a simple plugin architecture to add properties, events, compo
 
 		// Main display, if setup, is available
 		console.log(this.display); 
+
+		done(); // required!
 	};
 
 	// Clean-up when the application is destroyed
