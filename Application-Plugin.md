@@ -21,8 +21,11 @@ SpringRoll support a simple plugin architecture to add properties, events, compo
 	// when this is complete. The display and options are available here.
 	plugin.preload = function(done)
 	{
-		console.log(this.options.something); // Application options are available
-		console.log(this.display); // Main display, if setup, is available
+		// Application options are available
+		console.log(this.options.something); 
+
+		// Main display, if setup, is available
+		console.log(this.display); 
 	};
 
 	// Clean-up when the application is destroyed
