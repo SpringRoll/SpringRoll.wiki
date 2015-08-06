@@ -161,6 +161,14 @@ springroll.TaskManager.process(tasks, function(){
 });
 ```
 
+## Unloading Sounds
+
+A sound that has been preloaded can be unloaded by calling the `unload` method and providing a list of aliases to unload:
+
+```js
+app.sound.unload(["Water", "Crash", "Bang"]);
+```
+
 ## Playing Sounds
 
 The `play()` method is the best way to to play a sound by alias. There are a number of additional options that are provided to control the playback of sounds.
