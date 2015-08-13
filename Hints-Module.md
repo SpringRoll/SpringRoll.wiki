@@ -17,7 +17,7 @@ The Hints module can be used for the playback of instructional voice-over, anima
 If the Hints module is included in a project, a [HintsPlayer](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html) object will be added as a property called `hints` to the Application. This instance is used to control all Hints module functionality. (Unless otherwise specified, all functions and properties referenced here will be properties of `Application.instance.hints`)
 
 ####Setting
-First, a hint must be set - only one hint at a time may be set, but a GroupHint may be used in cases where multiple hints should be randomized or played in sequentially each time the HintsPlayer is told to `play()`. See **Hint Types** below for more info on setting hints.
+First, a hint must be set - only one hint at a time may be set, but a GroupHint may be used in cases where multiple hints should be randomized or played in sequentially each time the HintsPlayer is told to `play()`. When a hint is set, HintsPlayer is automatically enabled. See **Hint Types** below for more info on setting hints.
 
 ####Playing
 Once a hint is set, it will play either by manually calling `play()`, when the Container's `helpButton` is pressed, or at an interval set by calling `startTimer(<duration>)`. `startTimer`'s duration argument is optional, and defaults to 12000ms, or whatever the most recently set duration was (can be also changed by setting `timerDuration`). Once a timer has been started, it may be stopped by calling `stopTimer()` or `removeTimer()`. The timer may be reset to 0 (and continue running) by calling `resetTimer()`. 
@@ -38,4 +38,12 @@ Set by calling `anim()` with same arguments as `Animator.play()`, use the Animat
 Set by calling `func()`, call a function when it's time for a hint to play. As of SpringRoll 0.4, The function called will receive 2 arguments, completeCallback and cancelledCallback, which it should call when the custom hint is completed or cancelled to re-enable the HintsPlayer. Alternatively, you can call the HintPlayer's `funcDone()` function when complete. (In Springroll < 0.4, upon completion of a FunctionHint, you should set `enabled = true` and `startTimer()`, if applicable.)
 
 ##### GroupHint
-A collection of any number of any other type of hint. Set by calling `group()` and chaining additional hint setting functions afterward. To create a group of VOHints to randomize between, you'd do something like this: `app.hints.group().vo("hint1").vo("hint2").vo("hint3");`. To set a group of hints that cycles in order each time a hint is played, you'd do something like this: `app.hints.group().vo("lookForTheThing").addTier().vo("theThingIsRedAndRound").addTier().anim(thingMC, {anim:"clickMe", audio:"clickHere"});`. You can also have hints randomize within tiers: `app.hints.group().vo("hint1").vo("hint2").addTier().anim(thingMC, {anim:"clickMe", audio:"clickHere"});`. Other than the randomization and/or sequencing, the individual hints behave exactly the same as when set individually.
+A collection of any number of any other type of hint. Set by calling `group()` and chaining additional hint setting functions afterward. 
+
+To create a group of VOHints to randomize between, you'd do something like this: `app.hints.group().vo("hint1").vo("hint2").vo("hint3");`. 
+
+To set a group of hints that cycles in order each time a hint is played, you'd do something like this: `app.hints.group().vo("lookForTheThing").addTier().vo("theThingIsRedAndRound").addTier().anim(thingMC, {anim:"clickMe", audio:"clickHere"});`. 
+
+You can also have hints randomize within tiers: `app.hints.group().vo("hint1").vo("hint2").addTier().anim(thingMC, {anim:"clickMe", audio:"clickHere"});`. 
+
+Other than the randomization and/or sequencing, the individual hints in a GroupHint behave exactly the same as when set individually.
