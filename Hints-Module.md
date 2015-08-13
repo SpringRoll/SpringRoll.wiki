@@ -10,11 +10,8 @@ The Hints module can be used for the playback of instructional voice-over, anima
 ## Dependencies
 
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)**
-Either:
-* **[EaselJS Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)**
-or:
-* **[Pixi.js Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Animation-Module)**
-Modules required for optional functionality:
+
+* Either: **[EaselJS Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)** or: **[Pixi.js Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Animation-Module)**
 * **[Container Module]()** (optional) Required for external (Container) helpButton integration
 * **[Learning Media Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Media-Module) (optional) Required for automatic firing of Start/End Instruction events 
 
