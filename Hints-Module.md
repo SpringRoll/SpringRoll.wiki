@@ -40,9 +40,9 @@ Set by calling `func()`, call a function when it's time for a hint to play. As o
 ##### GroupHint
 A collection of any number of any other type of hint. Set by calling `group()` and chaining additional hint setting functions afterward. 
 
-To create a group of VOHints to randomize between, you'd do something like this: `app.hints.group().vo("hint1").vo("hint2").vo("hint3");`. 
+To create a group of hints to randomize between, chain up any number of hint setting calls, like this: `app.hints.group().vo("hint1").vo("hint2").vo("hint3");`. 
 
-To set a group of tiered hints that cycles in order each time a hint is played, you'd do something like this: `app.hints.group().vo("lookForTheThing").addTier().vo("theThingIsRedAndRound").addTier().anim(thingMC, {anim:"clickMe", audio:"clickHere"});`. 
+To set a group of tiered hints that cycles in order each time a hint is played, separate tiers of hints in sequential order with `addTier()`, like this: `app.hints.group().vo("lookForTheThing").addTier().vo("theThingIsRedAndRound").addTier().anim(thingMC, {anim:"clickMe", audio:"clickHere"});`. 
 
 You can also have hints randomize within tiers: `app.hints.group().vo("hint1").vo("hint2").addTier().anim(thingMC, {anim:"clickMe", audio:"clickHere"});`. 
 
