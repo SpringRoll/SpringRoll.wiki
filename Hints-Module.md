@@ -8,9 +8,7 @@ The Hints module can be used for the playback of instructional voice-over, anima
 * Will use the LearningMedia module's playInstruction() method (if present) to fire Start/End Instruction events for AnimatorHints or VOHints.
 
 ## Dependencies
-
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)**
-
 * Either: **[EaselJS Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)** or: **[Pixi.js Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Animation-Module)**
 * **[Container Module]()** (optional) Required for external (Container) helpButton integration
 * **[Learning Media Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Media-Module) (optional) Required for automatic firing of Start/End Instruction events 
