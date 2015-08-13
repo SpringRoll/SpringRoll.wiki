@@ -11,7 +11,7 @@ The Hints module can be used for the playback of instructional voice-over, anima
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)**
 * Either: **[EaselJS Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)** or: **[Pixi.js Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Animation-Module)**
 * **[Container Module]()** (optional) Required for external (Container) helpButton integration
-* **[Learning Media Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Media-Module) (optional) Required for automatic firing of Start/End Instruction events 
+* **[Learning Media Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Media-Module)** (optional) Required for automatic firing of Start/End Instruction events 
 
 ## Usage
 If the Hints module is included in a project, a [HintsPlayer](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html) object will be added as a property called 'hints' to the Application. This instance is used to control all Hints module functionality. (All functions and properties referenced here will be properties of app.hints)
