@@ -14,7 +14,7 @@ The Hints module can be used for the playback of instructional voice-over, anima
 * **[Learning Media Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Media-Module)** (optional) Required for automatic firing of Start/End Instruction events 
 
 ## Usage
-If the Hints module is included in a project, a [HintsPlayer](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html) object will be added as a property called `hints` to the Application. This instance is used to control all Hints module functionality. (Unless otherwise specified, all functions and properties referenced here will be properties of `app.hints`)
+If the Hints module is included in a project, a [HintsPlayer](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html) object will be added as a property called `hints` to the Application. This instance is used to control all Hints module functionality. (Unless otherwise specified, all functions and properties referenced here will be properties of `Application.instance.hints`)
 
 ####Setting
 First, a hint must be set - only one hint at a time may be set, but a GroupHint may be used in cases where multiple hints should be randomized or played in sequentially each time the HintsPlayer is told to `play()`. See **Hint Types** below for more info on setting hints.
