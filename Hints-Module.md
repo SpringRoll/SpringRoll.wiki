@@ -35,7 +35,7 @@ Set by calling `vo()` with same arguments as `VOPlayer.play()`, use the VOPlayer
 Set by calling `anim()` with same arguments as `Animator.play()`, use the Animator to play the specified MovieClip event (label) synced with audio. Automatically disables and re-enables the HintsPlayer.
 
 ##### FunctionHint
-Set by calling `func()`, call a function when it's time for a hint to play. As of SpringRoll 0.4, The function called will receive 2 arguments, completeCallback and cancelledCallback, which it should call when the custom hint is completed or cancelled to re-enable the HintsPlayer. Alternatively, you can call the HintPlayer's `funcDone()` function when complete. (In Springroll < 0.4, upon completion of a FunctionHint, you should set `enabled = true` and `startTimer()`, if applicable.)
+Set by calling `func(<function>)`, call a function when it's time for a hint to play. As of SpringRoll 0.4, The function called will receive 2 arguments, completeCallback and cancelledCallback, which it should call when the custom hint is completed or cancelled to re-enable the HintsPlayer. Alternatively, you can call the HintPlayer's `funcDone()` function when complete. (In Springroll < 0.4, upon completion of a FunctionHint, you should set `enabled = true` and `startTimer()`, if applicable.)
 
 ##### GroupHint
 A collection of any number of any other type of hint. Set by calling `group()` and chaining additional hint setting functions afterward. 
