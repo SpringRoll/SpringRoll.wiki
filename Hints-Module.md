@@ -17,7 +17,7 @@ The Hints module can be used for the playback of instructional voice-over, anima
 If the Hints module is included in a project, a [HintsPlayer](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html) object will be added as a property called `hints` to the Application. This instance is used to control all Hints module functionality. (Unless otherwise specified, all functions and properties referenced here will be properties of `Application.instance.hints`)
 
 ####Setting
-First, a hint must be set - only one hint at a time may be set, but a GroupHint may be used in cases where multiple hints should be randomized or played in sequentially each time the HintsPlayer is told to `play()`. When a hint is set, HintsPlayer is automatically enabled. See **[Hint Types](#hint-types)** below for more info on setting hints.
+Before using HintsPlayer, a hint must be set - only one hint at a time may be set, but a GroupHint may be used in cases where a collection of hints should be randomized or played in sequentially each time the HintsPlayer is told to `play()`. When a hint is set, HintsPlayer is automatically enabled. See **[Hint Types](#hint-types)** below for more info on setting hints.
 
 ####Playing
 Once a hint is set, it will play either by manually calling `play()`, when the Container's `helpButton` is pressed, or at an interval set by calling `startTimer(<duration>)`. `startTimer`'s duration argument is optional, and defaults to 12000ms, or whatever the most recently set duration was (can be also changed by setting `timerDuration`). Once a timer has been started, it may be stopped by calling `stopTimer()` or `removeTimer()`. The timer may be reset to 0 (and continue running) by calling `resetTimer()`. 
