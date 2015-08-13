@@ -50,7 +50,7 @@ app.hints.func(function(done)
 app.hints.func(function()
 {
 	// call this when completed after an async action
-	app.hints.enabled = false;
+	app.hints.enabled = true;
 
 });
 ```
