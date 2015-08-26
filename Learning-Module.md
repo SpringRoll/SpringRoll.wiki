@@ -20,6 +20,28 @@ In order to use the Learning module, make sure to include the module's JavaScrip
 ]
 ```
 
+<hr>
+## Application Plugin
+
+The Captions module options and properties that are added to the Application.
+
+### Events
+
+* **learningEvent** Event dispatched when a new learning event has been dispatched. 
+
+ * @param `object` **data** The event data
+ * @param `string` **data.game_id** The unique game id
+ * @param `string` **data.event_id** The unique event id
+ * @param `object` **data.event_data** The data attached to event
+ * @param `int` **data.event_data.event_code** The code of the event
+
+
+### Properties
+
+* **learning** (`springroll.Learning`) The reference to main Learning object.
+
+<hr>
+
 ## Default Event Codes
 
 Here's the complete list of Learning Analytics event codes that are mapped to pre-existing methods. 
