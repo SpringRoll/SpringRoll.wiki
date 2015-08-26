@@ -1,4 +1,29 @@
+The Learning module is design to create a dynamically generated API to match an event specification for tracking Learning Analytic events. This makes it easy to implement as well as verify events coming from an application. The Learning modules create handy "tray" which can be use to check event validation when build in debug mode.  
+
+## Dependencies
+
+* **[Bellhop](https://github.com/SpringRoll/Bellhop)** The library which handles the communication between the Application and the parent iframe container.
+* **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** 
+
+## Installing
+
+In order to use the Learning module, make sure to include the module's JavaScript file within the **springroll.json** file within your project. The module needs to be included _after_ the core. Notice that **learning.css** is only added to the `librariesDebug` list. 
+
+```json
+"libraries": [
+	"components/springroll/dist/core.min.js",
+	"components/springroll/dist/modules/learning.min.js"
+],
+"librariesDebug": [
+	"components/springroll/dist/core.js",
+	"components/springroll/dist/modules/learning.js",
+	"components/springroll/dist/modules/learning.css"
+]
+```
+
 ## Default Event Codes
+
+Here's the complete list of Learning Analytics event codes that are mapped to pre-existing methods. 
 
 ```json
 {
