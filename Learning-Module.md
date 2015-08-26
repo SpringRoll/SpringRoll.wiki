@@ -2,7 +2,6 @@ The Learning module is design to create a dynamically generated API to match an 
 
 ## Dependencies
 
-* **[Bellhop](https://github.com/SpringRoll/Bellhop)** The library which handles the communication between the Application and the parent iframe container.
 * **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** 
 
 ## Installing
