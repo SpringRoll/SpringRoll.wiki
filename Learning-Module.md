@@ -77,3 +77,13 @@ Here's the complete list of Learning Analytics event codes that are mapped to pr
 	"4100": "submitAnswer"
 }
 ```
+
+## Convenience
+
+### Custom Named Events
+
+There some some generic named events like `event2025`. Not all event codes have a baked-in name. If you would like to create a human-readable name for your event, create a **specDictionary.json** file in your config folder (along side **spec.json**). See [Learning config setup](https://github.com/SpringRoll/SpringRoll/wiki/Config-System#learning-config) for an example. 
+
+### Measuring Durations
+
+It's common for many events to ask for the duration of a user or computer initiated event. The Learning module has convenience methods for measuring duration. Check out the methods [`startTimer`](http://springroll.github.io/SpringRoll/classes/springroll.Learning.html#method_startTimer), [`stopTimer`](http://springroll.github.io/SpringRoll/classes/springroll.Learning.html#method_stopTimer), [`pollTimer`](http://springroll.github.io/SpringRoll/classes/springroll.Learning.html#method_pollTimer), [`removeTimer`](http://springroll.github.io/SpringRoll/classes/springroll.Learning.html#method_removeTimer). These timer methods keep into account the pause state of the game, so there's no bother needing to worry about that. 
