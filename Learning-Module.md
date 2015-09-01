@@ -1,4 +1,4 @@
-The Learning module is design to create a dynamically generated API to match an event specification for tracking Learning Analytic events. This makes it easy to implement as well as verify events coming from an application. The Learning modules create handy "tray" which can be use to check event validation when build in debug mode.  
+The Learning module is designed to create a dynamically generated API to match an event specification for tracking Learning Analytic events. This makes it easy to implement as well as verify events coming from an application. The Learning modules create handy "tray" which can be use to check event validation when build in debug mode.  
 
 ## Dependencies
 
