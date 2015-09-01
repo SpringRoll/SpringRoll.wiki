@@ -4,7 +4,7 @@ The EaselJS Learning module is designed to create some convenience methods for a
 
 * **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** 
 * **[Learning Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Module)** 
-* **[EaselJS Display](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Display-Module)** 
+* **[EaselJS Display Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Display-Module)** 
 
 ## Installing
 
