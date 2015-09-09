@@ -17,6 +17,7 @@
 * **[Learning Media Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Media-Module)** 
 * **[Native Display Module](https://github.com/SpringRoll/SpringRoll/wiki/Native-Display-Module)** 
 * **[Pixi.js Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Animation-Module)** 
+* **[Pixi.js Spine Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Spine-Module)** 
 * **[Pixi.js Display Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Display-Module)** 
 * **[Pixi.js UI Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-UI-Module)**
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)**
