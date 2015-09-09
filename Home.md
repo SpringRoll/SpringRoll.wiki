@@ -26,6 +26,7 @@ The framework consists of a core and a collection of optional modules. These mod
 * **[Native Display Module](https://github.com/SpringRoll/SpringRoll/wiki/Native-Display-Module)** _native-display_
 * **[Pixi.js Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Animation-Module)** _pixi-animation_
 * **[Pixi.js Display Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Display-Module)** _pixi-display_
+* **[Pixi.js Spine Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-Spine-Module)** _pixi-spine_
 * **[Pixi.js UI Module](https://github.com/SpringRoll/SpringRoll/wiki/Pixi.js-UI-Module)** _pixi-ui_
 * **[Sound Module](https://github.com/SpringRoll/SpringRoll/wiki/Sound-Module)** _sound_
 * **[States Module](https://github.com/SpringRoll/SpringRoll/wiki/States-Module)** _states_
