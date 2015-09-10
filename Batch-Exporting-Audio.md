@@ -17,7 +17,7 @@ Not mentioned in that video is the "Export Settings" (at the bottom of the Match
 * [Audacity](http://audacityteam.org/) - Free audio editing tool
 * [LAME for Audacity](http://wiki.audacityteam.org/wiki/Lame_Installation) - Open Source MP3 encoding library (unlicensed implementation of patented algorithm - use at own discretion)
 
-#### Method 1:
+#### Method 1: Export Multiple
 
 1. Open Audacity or create a new Audacity Project (File->New)
 2. Drag finalized, uncompressed audio files into project window (may take a while to import all files)
@@ -28,7 +28,7 @@ Not mentioned in that video is the "Export Settings" (at the bottom of the Match
 
 Repeat steps 3 through 6 for all desired file formats.
 
-#### Method 2:
+#### Method 2: Batch Processing
 (More initial setup, less clicking)
 
 1. Open Audacity
