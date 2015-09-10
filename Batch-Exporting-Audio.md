@@ -12,8 +12,8 @@ Not mentioned in that video is the "Export Settings" (at the bottom of the Match
 ## Compressing multiple audio files using Audacity:
 
 ### Required software:
-[Audacity](http://audacityteam.org/) - Free audio editing tool
-[LAME for Audacity](http://wiki.audacityteam.org/wiki/Lame_Installation) - Open Source MP3 encoding library (unlicensed implementation of patented algorithm - use at own discretion)
+* [Audacity](http://audacityteam.org/) - Free audio editing tool
+* [LAME for Audacity](http://wiki.audacityteam.org/wiki/Lame_Installation) - Open Source MP3 encoding library (unlicensed implementation of patented algorithm - use at own discretion)
 
 ### Method 1:
 
