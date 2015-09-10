@@ -23,6 +23,7 @@ Not mentioned in that video is the "Export Settings" (at the bottom of the Match
 4. Select desired format in "Export format" dropdown
 5. Select desired quality level in "Options" menu to the right of "Export format" dropdown
 6. Click "Export", then click "OK" to accept metadata for each track - when finished setting metadata, batch export of all tracks will begin.
+
 Repeat steps 3 through 6 for all desired file formats.
 
 ### Method 2: More initial setup, less clicking
@@ -41,4 +42,5 @@ Repeat steps 3 through 6 for all desired file formats.
 12. Select the Chain you created, and click "Apply to Files..."
 13. Browse to the files you wish to convert, select them all then click "Open"
 14. The files will be exported to a folder named "cleaned" in the location where the original files are
+
 For future conversions you can start with step 11 (or step 9 if quality change is required)
