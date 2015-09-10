@@ -32,3 +32,4 @@
 * **[Extending SpringRoll](https://github.com/SpringRoll/SpringRoll/wiki/Extending-SpringRoll)**
 * **[Config System](https://github.com/SpringRoll/SpringRoll/wiki/Config-System)**
 * **[Application Plugin](https://github.com/SpringRoll/SpringRoll/wiki/Application-Plugin)**
+* **[Batch Exporting Audio](https://github.com/SpringRoll/SpringRoll/wiki/Batch-Exporting-Audio)**
