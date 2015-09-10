@@ -1,21 +1,23 @@
-## Normalizing Audio by Perceived Loudness
+### Normalizing Audio by Perceived Loudness
 
+#### Broadcast Standard
 The [ITU BS.1770 loudness standard](http://www.tcelectronic.com/loudness/broadcast-standards/) is a specification for determining the perceived loudness of audio for broadcast applications. In the EU, Japan, and the US, broadcast media is either required or suggested to be at or around -23 or -24 LUFS (Loudness Units relative to Full Scale) using this method. These guidelines/requirements help to prevent drastic changes in loudness when switching from one channel to the next or when a new program or commercial comes on.
 
-These broadcast standards do not apply to the web and mobile devices. Because of the nature of the mobile media experience (tiny speakers, noisy environments, etc.), there is a need for media to be louder than the broadcast standard to provide a sufficiently audible experience to the greatest possible number of listeners. With many content producers following [Apple's lead](http://www.tcelectronic.com/media/2040040/mobile-test-paper-2013.pdf) in this area, a (pseudo-)standard has emerged and become popular in audio production for mobile devices and the web: -16 LUFS. This provides a sufficient boost in loudness over the broadcast standard, while still allowing for a dynamic range that should satisfy all but the pickiest audiophiles.
+#### Mobile "Standard"
+These broadcast standards do not apply to the web and mobile devices. Because of the nature of the mobile media experience (tiny speakers, noisy environments, etc.), there is a need for media to be louder than the broadcast standard to provide a sufficiently audible experience to the greatest possible number of listeners. With many content producers following [Apple's lead](http://www.tcelectronic.com/media/2040040/mobile-test-paper-2013.pdf) in this area, a (pseudo-)standard has emerged and become popular in audio production for mobile devices and the web: -16 LUFS. This provides a sufficient boost in loudness over the broadcast standard, with only a minimal reduction in dynamic range possible for most files.
 
-### Batch Normalization in Adobe Audition
+#### Batch Normalization in Adobe Audition
 It is quite easy to process large groups of audio files to be a consistent volume using these standards in Adobe Audition. Here is [a video demonstrating how to use this feature](https://www.youtube.com/watch?v=QS4dzPXkQ5c). The settings used in that video seem to be adequate for web and mobile games (Match to: ITU-R BS.1770-2, Loudness: -16 LUFS), but the "use limiting" checkbox should also be enabled, to prevent clipping in the case that a waveform would exceed 0 dB. The default settings of Look-Ahead Time: 12ms and Release Time: 200ms seem to give good results. 
 
 Not mentioned in that video is the "Export Settings" (at the bottom of the Match Volume panel), which allow automatic exporting of the audio files once the loudness has been adjusted. Audio should be exported from Audition in a non-compressed format, and all source material should be retained, as dynamic range may be lost in the normalization process. Audition sometimes produces glitchy files when exporting to compressed formats - Audacity tends to produce better results when compressing files.
 
-## Compressing multiple audio files using Audacity:
+### Compressing multiple audio files using Audacity:
 
-### Required software:
+#### Required software:
 * [Audacity](http://audacityteam.org/) - Free audio editing tool
 * [LAME for Audacity](http://wiki.audacityteam.org/wiki/Lame_Installation) - Open Source MP3 encoding library (unlicensed implementation of patented algorithm - use at own discretion)
 
-### Method 1:
+#### Method 1:
 
 1. Open Audacity or create a new Audacity Project (File->New)
 2. Drag finalized, uncompressed audio files into project window (may take a while to import all files)
@@ -26,7 +28,7 @@ Not mentioned in that video is the "Export Settings" (at the bottom of the Match
 
 Repeat steps 3 through 6 for all desired file formats.
 
-### Method 2: More initial setup, less clicking
+#### Method 2: More initial setup, less clicking
 
 1. Open Audacity
 2. Click "File->Edit Chains"
