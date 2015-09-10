@@ -28,7 +28,8 @@ Not mentioned in that video is the "Export Settings" (at the bottom of the Match
 
 Repeat steps 3 through 6 for all desired file formats.
 
-#### Method 2: More initial setup, less clicking
+#### Method 2:
+(More initial setup, less clicking)
 
 1. Open Audacity
 2. Click "File->Edit Chains"
