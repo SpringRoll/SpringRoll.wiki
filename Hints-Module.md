@@ -14,7 +14,7 @@ The Hints module can be used for the playback of instructional voice-over, anima
 * **[Learning Media Module](https://github.com/SpringRoll/SpringRoll/wiki/Learning-Media-Module)** (optional) Required for automatic firing of Start/End Instruction events 
 
 ## Usage
-If the Hints module is included in a project, a [HintsPlayer](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html) object will be added as a property called `hints` to the Application. This instance is used to control all Hints module functionality. (Unless otherwise specified, all functions and properties referenced here will be properties of `Application.instance.hints`)
+If the Hints module is included in a project, a [HintsPlayer](http://springroll.github.io/SpringRoll/docs/classes/springroll.HintsPlayer.html) object will be added as a property called `hints` to the Application. This instance is used to control all Hints module functionality. (Unless otherwise specified, all functions and properties referenced here will be properties of `Application.instance.hints`)
 
 ####Setting
 Before using HintsPlayer, a hint must be set - only one hint at a time may be set, but a GroupHint may be used in cases where a collection of hints should be randomized or played in sequentially each time the HintsPlayer is told to `play()`. When a hint is set, HintsPlayer is automatically enabled. See **[Hint Types](#hint-types)** below for more info on setting hints.
@@ -29,10 +29,10 @@ When a hint starts playing, the Container's `helpButton` will automatically be d
 Hints may be set by calling `anim()` to set an AnimatorHint, `vo()` to set a VOHint, `group()` to set a GroupHint, or `func()` to set a FunctionHint.
 
 ##### VOHint
-Set by calling `vo()` with [same arguments](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html#method_vo) as `VOPlayer.play()`, use the VOPlayer to play the specified audio. Automatically disables and re-enables the HintsPlayer.
+Set by calling `vo()` with [same arguments](http://springroll.github.io/SpringRoll/docs/classes/springroll.HintsPlayer.html#method_vo) as `VOPlayer.play()`, use the VOPlayer to play the specified audio. Automatically disables and re-enables the HintsPlayer.
 
 ##### AnimatorHint
-Set by calling `anim()` with [same arguments](http://springroll.github.io/SpringRoll/classes/springroll.HintsPlayer.html#method_anim) as `Animator.play()`, use the Animator to play the specified MovieClip event (label) synced with audio. Automatically disables and re-enables the HintsPlayer.
+Set by calling `anim()` with [same arguments](http://springroll.github.io/SpringRoll/docs/classes/springroll.HintsPlayer.html#method_anim) as `Animator.play()`, use the Animator to play the specified MovieClip event (label) synced with audio. Automatically disables and re-enables the HintsPlayer.
 
 ##### FunctionHint
 Set by calling `func(<function>)`, call a function when it's time for a hint to play. As of SpringRoll 0.4, The function called will receive 2 arguments, completeCallback and cancelledCallback, which it should call when the custom hint is completed or cancelled to re-enable the HintsPlayer. Alternatively, you can call the HintPlayer's `funcDone()` function when complete. (In Springroll < 0.4, upon completion of a FunctionHint, you should set `enabled = true` and `startTimer()`, if applicable.)
