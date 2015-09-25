@@ -162,4 +162,4 @@ app.on('init', function()
 ```
 ## Documentation
 
-See [docs](http://springroll.github.io/SpringRoll/classes/springroll.ScaleManager.html) for the **ScaleManager**.
+See [docs](http://springroll.github.io/SpringRoll/docs/classes/springroll.ScaleManager.html) for the **ScaleManager**.
