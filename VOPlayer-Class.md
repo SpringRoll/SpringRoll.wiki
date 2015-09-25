@@ -44,4 +44,4 @@ app.voPlayer.play([
 
 ## API Documentation
 
-To see the full list of methods available to `springroll.VOPlayer` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.VOPlayer.html).
+To see the full list of methods available to `springroll.VOPlayer` please see the full [documentation](https://springroll.github.io/SpringRoll/docs/classes/springroll.VOPlayer.html).
