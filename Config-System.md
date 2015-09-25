@@ -245,4 +245,4 @@ app.once('init', function()
 
 ## Documentation
 
-The [ConfigPlugin](http://springroll.github.io/SpringRoll/classes/springroll.ConfigPlugin.html) docs contain more information and events and properties which are created by the config system. 
+The [Application](http://springroll.github.io/SpringRoll/docs/classes/springroll.Application.html) docs contain more information and events and properties which are created by the config system. 
