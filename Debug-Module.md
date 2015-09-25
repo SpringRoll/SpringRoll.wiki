@@ -90,4 +90,4 @@ app.once('init', function()
 
 ## API Documentation
 
-See the [documentation](http://springroll.github.io/SpringRoll/classes/springroll.Debug.html) for Debug.
+See the [documentation](http://springroll.github.io/SpringRoll/docs/classes/springroll.Debug.html) for Debug.
