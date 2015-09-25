@@ -59,4 +59,4 @@ app.on('init', function()
 
 ## API Documentation
 
-To see the full list of methods available to `springroll.Loader` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.Loader.html).
+To see the full list of methods available to `springroll.Loader` please see the full [documentation](https://springroll.github.io/SpringRoll/docs/classes/springroll.Loader.html).
