@@ -174,4 +174,4 @@ The State has many convenient methods for changing state of the game and managin
 
 ## API Documentation
 
-See the [documentation](https://springroll.github.io/SpringRoll/classes/springroll.StateManager.html) here for the StateManager. 
+See the [documentation](https://springroll.github.io/SpringRoll/docs/classes/springroll.StateManager.html) here for the StateManager. 
