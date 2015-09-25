@@ -315,4 +315,4 @@ Application.instance.on('resize', function(width, height){
 
 ## API Documentation
 
-To see the full list of methods available to `springroll.Application` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.Application.html).
+To see the full list of methods available to `springroll.Application` please see the full [documentation](https://springroll.github.io/SpringRoll/docs/classes/springroll.Application.html).
