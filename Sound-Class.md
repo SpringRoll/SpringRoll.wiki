@@ -194,4 +194,4 @@ app.sound.play("Crash", {
 
 ## API Documentation
 
-To see the full list of methods available to `springroll.Sound` please see the full [documentation](https://springroll.github.io/SpringRoll/classes/springroll.Sound.html).
+To see the full list of methods available to `springroll.Sound` please see the full [documentation](https://springroll.github.io/SpringRoll/docs/classes/springroll.Sound.html).
