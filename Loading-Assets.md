@@ -1,4 +1,6 @@
-New in SpringRoll 0.4 is the improved asset loading. This make it possible to load different types of assets, to automatically cache loaded assets, and to handle the process of the load. The application had three new methods `load`, `unload` and `getCache`. This new system deprecates the Task module found in SpringRoll 0.3.
+There is a convenient loading system built into SpringRoll's [Core Module](/SpringRoll/SpringRoll/wiki/Core-Module) which is a wrapper for [PreloadJS](/CreateJS/PreloadJS). This system is responsible for loading different types of media (audio, images, data) as well as providing functionality for caching assets, loading multiple assets at once, manage complex load types, handling load progress, and URL browser cache-busting. 
+
+Application had three methods `load`, `unload` and `getCache` which are the main API methods for loading assets. 
 
 ## API Usage
 
@@ -14,9 +16,8 @@ app.load("assets/images/background.png", function(image)
 ```js
 app.load({
     src: "assets/images/background.png",
-    complete: function(result){},
-    progress: function(loaded){},
-    data: {}
+    complete: function(image){}, // when loading completes
+    progress: function(loaded){} // loading progress from 0 - 1
 });
 ```
 
