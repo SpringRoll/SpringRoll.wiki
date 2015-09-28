@@ -10,11 +10,11 @@ The main framework module (or "core") is required for including before any other
 * Saving session data
 * Managing browser cache
 * Event dispatching functionality
-* [`namespace` and `include` functions](https://github.com/SpringRoll/SpringRoll/wiki/include()-&-namespace())
+* [`namespace` and `include` functions](/SpringRoll/SpringRoll/wiki/include()-&-namespace())
 
 ## Dependencies
 
-* **[PreloadJS](https://github.com/CreateJS/PreloadJS)** Required for external loading of assets. Works with a variety of file-types like JSON, images, JavaScript, Sounds. 
+* **[PreloadJS](/CreateJS/PreloadJS)** Required for external loading of assets. Works with a variety of file-types like JSON, images, JavaScript, Sounds. 
 
 ## Installing
 
@@ -38,6 +38,7 @@ In order to use the Core module, make sure to include the module's JavaScript fi
 
 ## Workflows
 
-* **[Remote Debugging](https://github.com/SpringRoll/SpringRoll/wiki/Remote-Debugging)** How to use remote debugging
-* **[namespace() & include()](https://github.com/SpringRoll/SpringRoll/wiki/include()-&-namespace())**
-* **[Extending SpringRoll](https://github.com/SpringRoll/SpringRoll/wiki/Extending-SpringRoll)**
+* **[Loading Assets](/SpringRoll/SpringRoll/wiki/Loading-Assets)**
+* **[Remote Debugging](/SpringRoll/SpringRoll/wiki/Remote-Debugging)** How to use remote debugging
+* **[namespace() & include()](/SpringRoll/SpringRoll/wiki/include()-&-namespace())**
+* **[Extending SpringRoll](/SpringRoll/SpringRoll/wiki/Extending-SpringRoll)**
