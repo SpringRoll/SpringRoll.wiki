@@ -172,6 +172,45 @@ The State has many convenient methods for changing state of the game and managin
 
 **exit()** This method is called when the transition _finishes_ transitioning out of the state. At this point the panel is completely covered. This is a good place to remove any references, clean-up the display, remove children and unload any assets. 
 
+## Dynamic Loading Assets
+
+```js
+var state = new State();
+
+// Create a property on the state to "hold"
+// the assets that need to be loaded/unloaded
+state.onDemandAssets = null;
+
+state.on('loading', function(assets)
+{
+	// Save for later, this might change
+	// dynamically depending on what needs
+	// to be loaded in this round
+	this.onDemandAssets = [
+		{ id: "sprite1", src: "assets/images/sprite1.png" },
+		{ id: "sprite2", src: "assets/images/sprite2.png" }
+	];
+
+	// Add the assets to the assets parameter,
+	// this will hook them into the preload process
+	this.onDemandAssets.forEach(function(asset)
+	{
+		// if the assets need to be available to 
+		// createjs in the window.images object,
+		// add a complete callback for each asset
+		// and add it to the window.images
+		assets.push(assets);
+	});
+});
+
+// Unload the assets when we're done
+state.on('exit', function()
+{
+	this.app.unload(this.onDemandAssets);
+	this.onDemandAssets = null;
+});
+```
+
 ## API Documentation
 
 See the [documentation](https://springroll.github.io/SpringRoll/docs/classes/springroll.StateManager.html) here for the StateManager. 
