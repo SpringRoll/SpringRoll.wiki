@@ -5,7 +5,7 @@ Here is the basic requirements:
 * Build your application and libraries in debug mode (e.g. `grunt debug`).
 * Enable the `debugRemote` option on your application, see [docs](http://springroll.github.io/SpringRoll/docs/classes/springroll.Application.html#property_options.debugRemote).
 
-```
+```js
 // debugRemote can be IP or host name where to send logs
 // should be the computer on the network which is running
 // SpringRoll Studio with the Remote window opened. 
