@@ -1,4 +1,4 @@
-Welcome to the Wiki for the CloudKidFramework. Here's you'll find usage examples for the different modules. For more information about the API please consult the [documentation](http://springroll.github.io/SpringRoll/docs/).
+Welcome to the Wiki for the SpringRoll. Here's you'll find usage examples for the different modules. For more information about the API please consult the [documentation](http://springroll.github.io/SpringRoll/docs/).
 
 ## Modules
 
