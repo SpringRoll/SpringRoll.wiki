@@ -2,7 +2,7 @@ Welcome to the Wiki for the SpringRoll. Here's you'll find usage examples for th
 
 ## Modules
 
-[![Modules diagram](https://s3.amazonaws.com/springroll/SpringRoll_Modules_0.4.svg)](https://s3.amazonaws.com/springroll/SpringRoll_Modules_0.4.svg)
+[![Modules diagram](https://s3.amazonaws.com/springroll/SpringRoll_Modules_0.4.svg?v=0.4.11)](https://s3.amazonaws.com/springroll/SpringRoll_Modules_0.4.svg)
 
 The framework consists of a core and a collection of optional modules. These modules provide specific functionality which you can use in your canvas application, such as adding sound or setting up localization. Any distribution files (contained in the _dist_ folder) which does not include _.min_ are the concatenated, debug versions, a.k.a. _unminified versions_. These unminified versions include full documentation as well as any debug code. **It's unwise to use the unminified versions in a production environment.**
 
