@@ -1,7 +1,6 @@
 # Modules
 
 * **[Core Module](/SpringRoll/SpringRoll/wiki/Core-Module)** (required)
-* **[Container](/SpringRoll/SpringRoll/wiki/Container)**
 * **[Container Client Module](/SpringRoll/SpringRoll/wiki/Container-Client-Module)** 
 * **[Captions Module](/SpringRoll/SpringRoll/wiki/Captions-Module)**
 * **[Debug Module](/SpringRoll/SpringRoll/wiki/Debug-Module)**
