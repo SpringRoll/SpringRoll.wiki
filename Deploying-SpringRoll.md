@@ -1,5 +1,3 @@
-# Deployment Steps
-
 These steps will properly tag a new release in SpringRoll on GitHub, deploy the documentation and release a new version on [NPM](https://npmjs.org). 
 
 1. On command-line, go to the locally cloned SpringRoll directory
