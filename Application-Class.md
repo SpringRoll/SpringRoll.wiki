@@ -238,7 +238,7 @@ Get a collection of all the current displays.
 _array_ The list of displays
 
 ###removeDisplay(id)
-Remove an Application's display by an id.
+Remove an Application's display by an id.The canvas element is _not_ removed from the DOM, only the SpringRoll Display object is destroyed.
 
 **Parameters**
 * **id** _string_ The id attribute of the canvas DOMElement
