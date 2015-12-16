@@ -266,7 +266,7 @@ app.on({
 ```
 
 ### init
-When the application is initialized and ready to use. 
+When the application is initialized and ready to use. All plugins have been preloaded at this point. The default display, if supplied in the options, is available and ready to use. The application is unpaused and updating at this point. This event is the best place to start application logic.
 
 ### destroy
 When the application is destroyed by calling `app.destroy()`. Other modules and components and listen to the destroy event and do any required clean-up of timers, event listeners, etc. 
