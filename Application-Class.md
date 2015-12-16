@@ -168,7 +168,7 @@ Useful for debugging, will allow Application options to be set by the query stri
 ### options.updateTween
 
 * Type: boolean
-* Default: false
+* Default: true
 
 If using TweenJS, setting this to true, the Application will update the Tween itself. If set to false, you're responsible for updating Tween.
 
