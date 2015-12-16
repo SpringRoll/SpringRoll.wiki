@@ -275,7 +275,7 @@ When the application is destroyed by calling `app.destroy()`. Other modules and 
 The main frame update, or tick of the application. No need to create your own setInterval, just listen to the update event.
 
 **Arguments**
-* **elapsed** _int_ The number of milliseconds since the last frame update.
+* **elapsed** _int_ The number of milliseconds since the last frame update was completed.
 
 ### pause
 The pause event happen whenever a change in either pausing or resuming the Application. 
