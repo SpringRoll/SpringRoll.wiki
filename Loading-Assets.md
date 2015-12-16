@@ -254,13 +254,13 @@ Or the color-split version:
 
 ### Flash Art Task
 
-Requires **EaselJS Display**. When used with the AssetManager, it's possible to complete unload library symbols defined in the Flash-exported file. Will return `springroll.easeljs.FlashArt` object.
+Requires **EaselJS Display**. When used with the AssetManager, it's possible to completely unload library symbols defined in the Flash-exported file. Will return `springroll.easeljs.FlashArt` object.
 
 ```js
 {
 	src: "assets/js/Transition.js",
 	type: "easeljs",
-	format: "springroll.easljs.FlashArt",
+	format: "springroll.easeljs.FlashArt",
 	//images array is optional
 	images: [
 		"url/to/image1.png",
