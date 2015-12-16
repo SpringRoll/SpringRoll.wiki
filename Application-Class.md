@@ -131,6 +131,21 @@ If responsive is `true`, the `width` and `height` properties on the `<canvas>` e
 
 By default, elements which are resize using `options.resizeElement` are resized proportional to the original width and height of the canvas. If you wish to un-uniformly resize the canvas, set `uniformResize` to false. 
 
+### options.maxWidth
+
+If doing uniform resizing, optional parameter to add a maximum width relative to the original height. This allows for "title-safe" responsiveness. Must be greater than the original width of the canvas.
+
+* Type: int
+* Default: 0
+
+### options.maxHeight
+
+If doing uniform resizing, optional parameter to add a maximum height relative to the original width. This
+allows for "title-safe" responsiveness. Must be greater than the original height of the canvas.
+
+* Type: int
+* Default: 0
+
 ### options.debug
 
 * Type: boolean
