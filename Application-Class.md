@@ -2,7 +2,7 @@ Application is the first class you need to create to get started using the frame
 
 ## Usage
 
-It's assumed that there can only ever be a single `springroll.Application` instance created. It's possible to get the singleton instance via `springroll.Application.instance`. Here's a basic HTML page setup.
+It's assumed that there can only ever be a single `springroll.Application` instance created. Here's a basic HTML page setup.
 
 ```html
 <html>
@@ -208,7 +208,7 @@ Add a new display to the list of application display. A display is a specific re
 _object_ The new display object created.
 
 ```js
-var display = Application.instance.addDisplay(
+var display = app.addDisplay(
 	"stage", 
 	springroll.easeljs.EaselJSDisplay, {
 		clearView: true,
@@ -227,7 +227,7 @@ Get an Application's display by id.
 The display object if found, null if not.
 
 ```js
-var display = Application.instance.getDisplay("stage");
+var display = app.getDisplay("stage");
 Debug.log("Canvas size [" + display.width + ", " + display.height + "]");
 ```
 
@@ -244,7 +244,7 @@ Remove an Application's display by an id.
 * **id** _string_ The id attribute of the canvas DOMElement
 
 ```js
-Application.instance.removeDisplay("stage");
+app.removeDisplay("stage");
 ```
 
 ###calculateDisplaySize(size)
@@ -258,10 +258,10 @@ Calculates the resizing of displays. By default, this limits the new size to the
 Event handling is very similar to JQuery or other popular JavaScript libraries. Here are some examples of adding events to the Application:
 
 ```js
-Application.instance.on('init', function(){
+app.on('init', function(){
 	// Ready!
 });
-Application.instance.on({
+app.on({
 	init: function(){
 		// Ready!
 	},
@@ -275,7 +275,7 @@ Application.instance.on({
 When the application is initialized and ready to use. 
 
 ### destroy
-When the application is destroyed by calling `Application.instance.destroy()`. Other modules and components and listen to the destroy event and do any required clean-up of timers, event listeners, etc. 
+When the application is destroyed by calling `app.destroy()`. Other modules and components and listen to the destroy event and do any required clean-up of timers, event listeners, etc. 
 
 ### update
 The main frame update, or tick of the application. No need to create your own setInterval, just listen to the update event.
@@ -304,7 +304,7 @@ The resize event happens whenever the Application displays are resized.
 
 ```js
 var center;
-Application.instance.on('resize', function(width, height){
+app.on('resize', function(width, height){
 	// Get the new center point of the application	
 	center = {
 		x : width / 2,
