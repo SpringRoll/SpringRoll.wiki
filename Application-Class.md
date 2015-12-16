@@ -184,7 +184,7 @@ The DOM element id to use as the default display. Requires `options.display` to 
 * Type: function
 * Default: null
 
-The JavaScript "class" to use when creating a new display. Options could include `springroll.CreateJSDisplay` for a CreateJS canvas renderer, `springroll.PixiDisplay` for a PixiJS canvas renderer, or `springroll.GenericDisplay` for a native canvas renderer.
+The JavaScript "class" to use when creating a new display. Options could include `springroll.easeljs.EaselJSDisplay` for a CreateJS canvas renderer, `springroll.pixi.PixiDisplay` for a PixiJS canvas renderer, or `springroll.native.NativeDisplay` for a native canvas renderer.
 
 ### options.displayOptions
 
