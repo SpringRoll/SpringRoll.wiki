@@ -21,7 +21,7 @@ It's assumed that there can only ever be a single `springroll.Application` insta
 			// Create the application, provide additional options
 			var app = new springroll.Application({
 				canvasId: "stage",
-				display: springroll.NativeDisplay
+				display: springroll.native.NativeDisplay
 			});
 
 			// Listen for when the application
