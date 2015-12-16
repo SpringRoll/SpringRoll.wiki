@@ -117,6 +117,13 @@ app.on('init', function(){
 
 If you want your application to automatically resize the canvas to the size of a specific element. This can either be a string of the id of a DOM element, the actual DOMElement or the Window object. The application will change the width and height properties of the displays to fill the fit the width and height of the resize element. 
 
+### options.responsive
+
+* Type: Boolean
+* Default: false
+
+If responsive is `true`, the `width` and `height` properties are adjusted on the `<canvas>` element. If responsive is `false`, the `style` width and height is set. It's assumed that responsive applications will adjust their own elements.
+
 ### options.uniformResize
 
 * Type: boolean
