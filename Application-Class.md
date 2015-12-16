@@ -197,11 +197,11 @@ Optional, additional options that get passed to the constructor of the display b
 
 ### addDisplay(id, displayConstructor, [options])
 
-Add a new display to the list of application display. A display is a specific renderer (CreateJS, PIXI, native) attached to a canvas DOMElement on the stage.
+Add a new display to the list of application display. A display is a specific renderer (EaselJS, PIXI, native) attached to a canvas DOMElement on the stage.
 
 **Parameters**
 * **id** _string_ The id attribute of the canvas DOMElement
-* **displayConstructor** _function_ The function to create the new display from. Options include: `springroll.CreateJSDisplay`, `springroll.PixiDisplay`, or `springroll.GenericDisplay`
+* **displayConstructor** _function_ The function to create the new display from. Options include: `springroll.easeljs.EaselJSDisplay`, `springroll.pixi.PixiDisplay`, or `springroll.native.NativeDisplay`
 * **options** _object_ (optional) Display-specific options
 
 **Return**
@@ -210,7 +210,7 @@ _object_ The new display object created.
 ```js
 var display = Application.instance.addDisplay(
 	"stage", 
-	springroll.CreateJSDisplay, {
+	springroll.easeljs.EaselJSDisplay, {
 		clearView: true,
 		mouseOverRate: 20
 	}
