@@ -122,7 +122,7 @@ If you want your application to automatically resize the canvas to the size of a
 * Type: Boolean
 * Default: false
 
-If responsive is `true`, the `width` and `height` properties are adjusted on the `<canvas>` element. If responsive is `false`, the `style` width and height is set. It's assumed that responsive applications will adjust their own elements.
+If responsive is `true`, the `width` and `height` properties on the `<canvas>` element are changed on Application resize. If responsive is `false`, the `style` attribute width and height are set on Application resize. It's assumed that responsive applications will adjust their own elements.
 
 ### options.uniformResize
 
