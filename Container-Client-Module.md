@@ -3,7 +3,6 @@ The Container Client module is a small plugin for Application which allows for c
 ## Features
 
 * Manage Single-play and continuous-play modes in Application
-* Send Google Analytic events to Container
 * Allow Container to feature-detect Application (Sound, Captions, etc)
 * Allow Container to toggle captions, music, sound effects, voice-over or all sound
 * Allow Container to pause/resume Application
