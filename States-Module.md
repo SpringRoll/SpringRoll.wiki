@@ -2,8 +2,9 @@ The States module provides a solution for managing the loading and choreography 
 
 ## Dependencies
 
-* **[Core Module](https://github.com/SpringRoll/SpringRoll/wiki/Core-Module)** _core_
-* **[EaselJS Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)**  _easeljs-animation_ or **[PIXI Animation Module](https://github.com/SpringRoll/SpringRoll/wiki/PIXI-Animation-Module)** _pixi-animation_
+* **[Core Module](/SpringRoll/SpringRoll/wiki/Core-Module)** _core_
+* **[Animation Module](/SpringRoll/SpringRoll/wiki/Animation-Modules)** _animation_
+* **[EaselJS Animation Module](/SpringRoll/SpringRoll/wiki/EaselJS-Animation-Module)**  _easeljs-animation_ or **[PIXI Animation Module](/SpringRoll/SpringRoll/wiki/PIXI-Animation-Module)** _pixi-animation_
 
 ## Installing
 
@@ -12,11 +13,13 @@ In order to use the States module, make sure to include the module's JavaScript 
 ```json
 "libraries": [
 	"components/springroll/dist/core.min.js",
+	"components/springroll/dist/modules/animation.min.js",	
 	"components/springroll/dist/modules/easeljs-animation.min.js",
 	"components/springroll/dist/modules/states.min.js"
 ],
 "librariesDebug": [
 	"components/springroll/dist/core.js",
+	"components/springroll/dist/modules/animation.min.js",
 	"components/springroll/dist/modules/easeljs-animation.js",
 	"components/springroll/dist/modules/states.js"
 ]
