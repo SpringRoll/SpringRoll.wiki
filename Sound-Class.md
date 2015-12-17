@@ -138,14 +138,13 @@ If a sound is played via `app.sound.play(alias)` and the audio file has not been
 
 ```js
 // no optional dependencies used
-app.sound.preload("water", function()
+app.sound.preload("Water", function()
 {
 	// water sound is ready to go!
 });
 ```
 
 ```js
-// uses the Tasks module
 app.sound.preload(["Water", "Crash", "Bang"], function()
 {
 	// The sound aliases are ready to use!
