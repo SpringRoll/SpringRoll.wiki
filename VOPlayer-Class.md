@@ -19,9 +19,9 @@ app.on('init', function()
 ###play(idOrList, [callback, [cancelledCallback]])
 
 **Parameters**
-* **idOrList** _array|string_ The alias of the audio file to play or the array of items to play/call in order. Acceptable items in the list include int (millisecond days), audio alias strings, and functions. 
-* **callback** _function_ (optional) The callback function when the play completes.
-* **cancelledCallback** _function_ (optional) The callback when the stopped is called before the audio is finished playing.
+* **idOrList** _array|string_ The alias of the audio file to play or the array of items to play/call in order. Acceptable items in the list include int (millisecond delays), audio alias strings, and functions. 
+* **callback** _function_ (optional) The callback function when play completes.
+* **cancelledCallback** _function_ (optional) The callback when stop is called before the audio is finished playing.
 
 **Example**
 
