@@ -27,7 +27,7 @@ The Captions module options and properties that are added to the Application.
 
 ### Options
 
-* **options.captions** (`String`, `DOMElement`, `createjs.Text`, `PIXI.Text` or `PIXI.BitmapText`) The output where to display the captions. Default is `"captions"` which is the ID of a DOM element.
+* **options.captions** (`String`, `DOMElement`) The output where to display the captions either a DOM element or the ID of a DOM element. Default is `"captions"` which is the ID of a DOM element.
 * **options.captionsPath** (`String`) The path to the captions dictionary which is preloaded before the application initializes.
 
 ### Properties
