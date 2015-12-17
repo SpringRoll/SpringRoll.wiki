@@ -47,6 +47,4 @@ In order to use the Container Client module, make sure to include the module's J
 
 ### Methods
 
-**analyticEvent(action, [label], [value])** Event to call when dispatching a Google Analytics event. Notice that the category is missing, the name of the Application is used for the category (e.g., `var app = new Application({ name: 'MyGame' });`)
-
 **endGame([exitType='game_completed'])** Self-exit method. In some contexts, this can be used to tell the Container to close the iframe.
