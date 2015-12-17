@@ -2,7 +2,6 @@ The Sound module is build on [CreateJS's](http://createjs.com) [SoundJS](http://
 
 ## Features
 
-* Singleton (`springroll.Sound.instance`) to manage all sound output
 * Provides sound-grouping, a.k.a. sound "contexts", for muting and pausing groups of sounds
 * Easily configurable, but with defaults for WebAudio with Flash fallback
 * Voice-over player (`springroll.VOPlayer`) for playing a list of sounds
