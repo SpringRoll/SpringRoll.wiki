@@ -121,9 +121,9 @@ app.sound.play("Crash");
 
 **Configuration Properties**
 
-* **context** _string_ The user-defined sound group to add the sounds to. The context can be used to call `setContextMute`, `setContextVolume`, etc to control all sounds within the context. 
+* **context** _string_ The user-defined sound group to add the sounds to. The Sound class can be used to call `setContextMute`, `setContextVolume`, etc to control all sounds within the context. 
 * **path** _string_ The relative folder-path to the audio files. If a `basePath` is defined on the `springroll.Application` instance, this is automatically prepended to this path.
-* **soundManifest** _array_ The collection of sound definition resources (either an object or a string).
+* **sounds** _array_ The collection of sound definition resources (either an object or a string).
 
 **Sound Definition Properties**
 
