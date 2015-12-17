@@ -19,7 +19,9 @@ app.once('init', function()
 		path: "assets/sounds/sfx/",
 		sounds: [
 			// will add "assets/sounds/sfx/someAlias.mp3" (or .ogg)
-			"someAlias" 
+			"someAlias",
+			"someMusic",
+			"someVO" 
 		] 
 	});
 
