@@ -77,7 +77,7 @@ app.once('init', function()
 * Type: string
 * Default: 'assets/swfs/'
 
-The relative, absolute or root-relative path to the **flashplugin.swf** provided with PreloadJS. This provides the Flash-fallback support for web browsers that do not support WebAudio such as Internet Explorer. 
+The relative, absolute or root-relative path to the **flashaudioplugin.swf** provided with SoundJS. This provides the Flash-fallback support for web browsers that do not support WebAudio such as Internet Explorer. 
 
 ### options.types
 
