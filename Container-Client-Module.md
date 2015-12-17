@@ -48,3 +48,5 @@ In order to use the Container Client module, make sure to include the module's J
 ### Methods
 
 **endGame([exitType='game_completed'])** Self-exit method. In some contexts, this can be used to tell the Container to close the iframe.
+
+**singlePlayEnd()** End a game that's in single-play mode. 
