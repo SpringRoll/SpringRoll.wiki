@@ -39,7 +39,7 @@ app.once('init', function()
 ```
 ### Automatic Context
 
-Contents of **assets/config/config.json**. Requires the **tasks** module in order to automatically setup the sound contexts. Support for automatic context loading for `sounds.sfx`, `sounds.vo` and `sounds.music`. Below is setup for `sounds.sfx` only.
+Contents of **assets/config/config.json**. Support for automatic context loading for `sounds.sfx`, `sounds.vo` and `sounds.music`. Below is setup for `sounds.sfx` only.
 
 ```json
 {
