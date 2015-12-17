@@ -27,7 +27,7 @@ app.once('init', function()
 
 	// Sound is ready you can start playing here
 	// sound will download the start playing when it's available
-	// to preload the sound use this.sound.preload or this.sound.preloadSound
+	// to preload the sound use this.sound.preload
 	this.sound.play('someAlias');
 
 	// Music can be played
@@ -134,11 +134,11 @@ app.sound.play("Crash");
 
 ## Preloading Sounds
 
-If a sound is played via `springroll.Sound.instance.play(alias)` and the audio file has not been loaded, it will automatically load and play the sound. Lazy loading audio is not desirable in many situations, so the audio files should be preloaded before they're played when possible.
+If a sound is played via `app.sound.play(alias)` and the audio file has not been loaded, it will automatically load and play the sound. Lazy loading audio is not desirable in many situations, so the audio files should be preloaded before they're played when possible.
 
 ```js
 // no optional dependencies used
-app.sound.preloadSound("water", function()
+app.sound.preload("water", function()
 {
 	// water sound is ready to go!
 });
@@ -149,17 +149,6 @@ app.sound.preloadSound("water", function()
 app.sound.preload(["Water", "Crash", "Bang"], function()
 {
 	// The sound aliases are ready to use!
-});
-```
-
-```js
-// Requires the Tasks module
-var tasks = [];
-tasks.push(new springroll.SoundListTask("preloading my sounds", ["Water", "Crash", "Bang"], function(){
-	// The sound aliases are ready to use!
-}));
-springroll.TaskManager.process(tasks, function(){
-	// All preloading tasks complete!
 });
 ```
 
