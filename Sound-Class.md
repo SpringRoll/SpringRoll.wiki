@@ -18,23 +18,23 @@ app.once('init', function()
 		context: "sfx",
 		path: "assets/sounds/sfx/",
 		sounds: [
-			// will add "assets/sounds/sfx/someAlias.mp3" (or .ogg)
-			"someAlias",
-			"someMusic",
-			"someVO" 
+			// will add "assets/sounds/sfx/Water.mp3" (or .ogg)
+			"Water",
+			"Crash",
+			"Bang" 
 		] 
 	});
 
 	// Sound is ready you can start playing here
 	// sound will download the start playing when it's available
 	// to preload the sound use this.sound.preload
-	this.sound.play('someAlias');
+	this.sound.play('Water');
 
 	// Music can be played
-	this.music = "someMusic";
+	this.music = "Crash";
 
 	// Or use the VO Player
-	this.voPlayer.play("someVO");
+	this.voPlayer.play("Bang");
 });
 ```
 ### Automatic Context
@@ -48,7 +48,9 @@ Contents of **assets/config/config.json**. Support for automatic context loading
 			"context": "sfx",
 			"path": "assets/sounds/sfx/",
 			"sounds": [
-				"someAlias" 
+				"Water",
+				"Crash",
+				"Bang" 
 			] 
 		}
 	}
@@ -63,13 +65,13 @@ var app = springroll.Application({
 app.once('init', function()
 {
 	// Sound are already setup
-	this.sound.play('someAlias');
+	this.sound.play('Water');
 
 	// Music can be played
-	this.music = "someMusic";
+	this.music = "Crash";
 
 	// Or use the VO Player
-	this.voPlayer.play("someVO");
+	this.voPlayer.play("Bang");
 });
 ```
 ### options.swfPath
@@ -153,10 +155,15 @@ app.sound.preload(["Water", "Crash", "Bang"], function()
 
 ## Unloading Sounds
 
-A sound that has been preloaded can be unloaded by calling the `unload` method and providing a list of aliases to unload:
+A sound that has been preloaded can be unloaded by calling the `unload` method and providing a list of aliases to unload or by calling `unloadAll`.
 
 ```js
+// Unload a list of sounds
 app.sound.unload(["Water", "Crash", "Bang"]);
+```
+```js
+// Unload all sounds
+app.sound.unloadAll();
 ```
 
 ## Playing Sounds
