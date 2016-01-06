@@ -48,7 +48,7 @@ The State module options, properties and events that are added to the Applicatio
 
 ### Events
 
-**stateAdded** The event that's fire when a new state has been added to the StateManager. Two parameters: `id` (`String`) and `state` (`springroll.State`)
+**stateAdded** The event that's fired when a new state has been added to the StateManager. Two parameters: `id` (`String`) and `state` (`springroll.State`)
 
 <hr>
 
@@ -60,7 +60,7 @@ A transition is used to visual transition in and out of states. A transition is 
 
 ### States
 
-For any game which contains two or more screens, the State modules creates an easy way to switch between states. Here's an example of a game we're building that contains the following states:
+For any game which contains two or more screens, the State module creates an easy way to switch between states. Here's an example of a game we're building that contains the following states:
 
 * **Title State** - contains a background image and some UI elements
 * **Intro State** - contains a short animation setup
@@ -104,7 +104,7 @@ app.once('init', function()
 
 ### Extending `springroll.State`
 
-The State has many convenient methods for changing state of the game and managing loading. Here's en example of how to create a custom `TitleState` by extending the base `State` class.
+The State has many convenient methods for changing state of the game and managing loading. Here's an example of how to create a custom `TitleState` by extending the base `State` class.
 
 ```js
 (function(){
@@ -138,7 +138,7 @@ The State has many convenient methods for changing state of the game and managin
 
 #### State Constructor Options
 
-**panel** `createjs.Container` or `PIXI.DisplayObjectContainer` to use to display the visual elements of the current state.
+**panel** `createjs.Container` or `PIXI.DisplayObjectContainer` are used to display the visual elements of the current state.
 
 **options** (optional) The object properties to use for the state
  * **options.next** The `String` of the state alias which represents the next state to goto
@@ -198,7 +198,7 @@ state.on('loading', function(assets)
 		// createjs in the window.images object,
 		// add a complete callback for each asset
 		// and add it to the window.images
-		assets.push(assets);
+		assets.push(asset);
 	});
 });
 
