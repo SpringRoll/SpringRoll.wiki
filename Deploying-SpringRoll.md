@@ -10,4 +10,4 @@ These steps will properly tag a new release in SpringRoll on GitHub, deploy the 
 8. Zip the **./docs** folder locally and add it to latest release
 
 
-**These steps should be repeated if back-porting any changes to SprinRoll 0.3. It's important when tagging the release to specify the [0.3-hotfixes branch](https://github.com/SpringRoll/SpringRoll/tree/0.3-hotfixes)*
+**These steps should be repeated if back-porting any changes to SpringRoll 0.3. It's important when tagging the release to specify the [0.3-hotfixes branch](https://github.com/SpringRoll/SpringRoll/tree/0.3-hotfixes)*
