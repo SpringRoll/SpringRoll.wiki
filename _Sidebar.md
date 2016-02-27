@@ -34,3 +34,4 @@
 * **[Application Plugin](/SpringRoll/SpringRoll/wiki/Application-Plugin)**
 * **[Batch Exporting Audio](/SpringRoll/SpringRoll/wiki/Batch-Exporting-Audio)**
 * **[Deploying SpringRoll](/SpringRoll/SpringRoll/wiki/Deploying-SpringRoll)**
+* **[Optimized Art](/SpringRoll/SpringRoll/wiki/Optimized-Art-Creation-and-Usage)**
