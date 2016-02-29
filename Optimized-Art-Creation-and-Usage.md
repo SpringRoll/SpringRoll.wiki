@@ -4,7 +4,7 @@ Information about making art and animation for Canvas games.
 _It is strongly encouraged to use a Canvas document type in Flash CC, as this disables features that aren't supported._
 * List of unsupported features: http://helpx.adobe.com/flash/kb/unsupported-features-html5-canvas1.html
 * About the Canvas document type: http://helpx.adobe.com/flash/using/creating-publishing-html5-canvas-document.html
-* This page talks about making and working with art for the two main SpringRoll display types - [[EaselJS|EaselJS-Display-Module]] and [[PixiJS|Pixi.js-Display-Module]]. If it is talking about making art in Adobe Flash/Animate, it is probably talking about [PixiFlash](https://github.com/CloudKidStudio/PixiFlash).
+* This page talks about making and working with art for the two main SpringRoll display types - [[EaselJS|EaselJS-Display-Module]] and [[PixiJS|Pixi.js-Display-Module]]. If it is talking about making art in Adobe Flash/Animate for PixiJS, it is probably talking about [PixiFlash](https://github.com/CloudKidStudio/PixiFlash).
 * We have made a set of scripts that should be useful for animation and especially optimization. They are in the [FlashToolkit repository](https://github.com/SpringRoll/FlashToolkit).
 
 ---
@@ -106,7 +106,8 @@ _It is strongly encouraged to use a Canvas document type in Flash CC, as this di
     * __Memory__: minor to moderate
 * Compress images - use a moderate amount of JPEG compression on JPGs, and use 8-bit (paletted) PNGs whenever possible on PNGs.
   * On OSX, ImageAlpha is a great program for making 8-bit PNGs, and hooks into ImageOptim, which is a great program for lossless compression for both PNGs and JPGs.
-  * On Windows, there are fewer free programs for doing this, but searching around will find you good tools.
+  * On Windows, it is hard to find programs that compare to ImageAlpha and ImageOptim, but searching around will find you good tools.
+  * There are also online tools like TinyPNG that can make 8-bit PNGs for you.
   * If you have an image that needs transparency and has too many colors to be converted into an 8-bit PNG without noticable loss in image quality, you can use the AlphaSplitter tool (FlashToolkit) to split the PNG into separate alpha and color images. These can be recombined during [[SpringRoll's loading process|Loading-Assets]].
   * Optimizations:
     * __File size__: major
