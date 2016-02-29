@@ -84,7 +84,8 @@ _It is strongly encouraged to use a Canvas document type in Flash CC, as this di
 
 ### Bitmaps
 * Avoid compressing bitmaps within Flash - compression will be done better during integration. Additionally, you do not want to apply JPEG compression to a PNG - it harms the image quality and interferes with the PNG compression.
-* Bitmaps should be sized at/near 100% on the main timeline to retain image quality. If a bitmap is within a symbol that is smaller than 100%, the bitmap will need to be scaled up to balance out the symbol size.
+* Bitmaps should be sized at/near 100% on the main timeline to retain image quality and avoid wasting space. If a bitmap is within a symbol that is smaller than 100%, the bitmap will need to be scaled down to match the size that it is on the main timeline.
+  * Conversely, if a bitmap is scaled up within symbols to be larger than 100%, the bitmap itself should be larger to retain image quality.
   * When converting vector art to bitmaps with the _Copy Layers to Bitmap_ script, the script will attempt to do this for you, so long as you entered the clip you wish to convert from the main timeline instead of the library.
   * Optimizations:
     * __File size__: minor to moderate
