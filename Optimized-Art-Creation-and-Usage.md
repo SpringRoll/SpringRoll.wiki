@@ -5,6 +5,9 @@ _It is strongly encouraged to use a Canvas document type in Flash CC, as this di
 * List of unsupported features: http://helpx.adobe.com/flash/kb/unsupported-features-html5-canvas1.html
 * About the Canvas document type: http://helpx.adobe.com/flash/using/creating-publishing-html5-canvas-document.html
 * This page talks about making and working with art for the two main SpringRoll display types - [[EaselJS|EaselJS-Display-Module]] and [[PixiJS|Pixi.js-Display-Module]]. If it is talking about making art in Adobe Flash/Animate for PixiJS, it is probably talking about [PixiFlash](https://github.com/CloudKidStudio/PixiFlash).
+* Performance will vary depending on if you are rendering using Canvas2d or WebGL.
+  * EaselJS always uses Canvas2d.
+  * PixiJS uses WebGL wherever available. It will fall back to Canvas2d on IE9, IE10, iOS 6-7, and potentially older versions of Android or Safari for OSX.
 * We have made a set of scripts that should be useful for animation and especially optimization. They are in the [FlashToolkit repository](https://github.com/SpringRoll/FlashToolkit).
 
 ---
@@ -22,6 +25,7 @@ _It is strongly encouraged to use a Canvas document type in Flash CC, as this di
 * Bitmaps are good for displaying static art, and particularly complex art. This allows you to have lots of curves drawn, as well as fancy gradients and filters with no performance penalty, as they have already been drawn in the bitmap.
 * Generally speaking, drawing bitmap images is faster in both EaselJS and PixiJS's canvas fallback than drawing vector art. When in WebGL in PixiJS, it is exceptionally fast.
 * Don't use bitmap fills - just use bitmaps directly.
+  * Using the `Break Apart` command on bitmaps creates a bitmap fill.
 
 ### Masks
 * Masks are supported in EaseJS and PixiJS. _However_, in EaseJS and PixiJS's Canvas2D fallback, they are a significant performance hit, especially if you are masking a lot of content.
