@@ -5,7 +5,7 @@ Prior to conducting any work to upgrade a game, take a moment to go through the 
 
 In some cases, not all steps will be applicable to the particular game. Some games may require additional steps, depending on which modules/methods are used and how they were affected/changed in 0.4.
 
-### Overview
+#### Overview of the changes in version 0.4
 
 This SpringRoll update overhauls the loading system to make it easier to load multiple assets, to provide better more consistent asset caching, to provide convenience loading for complex asset types, and to converge the Task Module, async functions, AssetManagers and the Loader. 
 Other major changes:
