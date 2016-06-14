@@ -1,6 +1,6 @@
 **Upgrading Games Built in 0.3 to 0.4**
 
-# Step 0
+## Step 0
 Prior to conducting any work to upgrade a game, take a moment to go through the changes that were introduced in 0.4. This will provide a foundational understanding of what steps will be required.
 
 In some cases, not all steps will be applicable to the particular game. Some games may require additional steps, depending on which modules/methods are used and how they were affected/changed in 0.4.
