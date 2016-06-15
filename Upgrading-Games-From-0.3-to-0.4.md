@@ -61,3 +61,29 @@ Other major changes:
 * Fixed issues with VOPlayer (**sound**)
 * Fixed iOS Safari issue where `arguments.length` is an iterable property in strict mode (**core**)
 * Fixed ScaleManager not calculating item bounds and margins correctly for flipped (scale < 0) items. (**ui**)
+
+## Step 1
+
+In your IDE or text editor, open the file bower.json and point springroll to 0.4 so your bower looks like the example below:
+
+```
+{
+	"name": "project",
+	"version": "0.0.1",
+	"dependencies": {
+		"normalize-less": "*",
+		"springroll": "~0.4",
+		"bellhop": "*",
+		"soundjs": "https://github.com/SpringRoll/SoundJS.git",
+		"pixi.js": "https://github.com/SpringRoll/pixi.js.git"
+	},
+	"ignore": [
+		".gitignore",
+		".gitattributes",
+		"src",
+		"springroll.json",
+		"Gruntfile.js",
+		"package.js"
+	]
+}
+```
