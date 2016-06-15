@@ -91,7 +91,8 @@ In your IDE or text editor, open the file bower.json and point springroll to 0.4
 If you use [npm-check-updates](https://www.npmjs.com/package/npm-check-updates), you may run the following cli commands in sequence:
 
 ```
-ncu -u -m bower
+ncu -u -m bower;
+bower update;
 ```
 
 This command will also update other bower packages to the latest version. If you're using Springroll with plugins such as Keyboard updating using npm-check-updates is easier.
