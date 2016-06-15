@@ -88,7 +88,7 @@ In your IDE or text editor, open the file bower.json and point springroll to 0.4
 }
 ```
 
-If may also use [npm-check-updates](https://www.npmjs.com/package/npm-check-updates), you may run the following cli commands in sequence:
+If you use [npm-check-updates](https://www.npmjs.com/package/npm-check-updates), you may run the following cli commands in sequence:
 
 ```
 ncu -u -m bower
