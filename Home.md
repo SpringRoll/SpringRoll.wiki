@@ -1,4 +1,4 @@
-# Notice: This wiki refers to SpringRoll v1. If you are looking for information on v2, please go to [springroll.io](https://springroll.io/)
+# Notice: This wiki refers to SpringRoll v1. If you are looking for information on v2, please go to [springroll.io](http://springroll.io/)
 
 
 
