@@ -1,4 +1,8 @@
-Welcome to the Wiki for the SpringRoll. Here's you'll find usage examples for the different modules. For more information about the API please consult the [documentation](http://springroll.github.io/SpringRoll/docs/).
+# Notice: This wiki refers to SpringRoll v1. If you are looking for information on v2, please go to [springroll.io](https://springroll.io/)
+
+
+
+Welcome to the Wiki for the SpringRoll. Here you'll find usage examples for the different modules. For more information about the API please consult the [documentation](http://springroll.github.io/SpringRoll/docs/).
 
 ## Modules
 
